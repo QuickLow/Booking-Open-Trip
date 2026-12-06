@@ -1,0 +1,5 @@
+[
+  {"command": "frame.create", "params": {"name": "Test Frame", "x": 0, "y": 0, "width": 400, "height": 300, "props": {"fills": ["#FFFFFF"], "cornerRadius": 16}}},
+  {"command": "text.create", "params": {"text": "Poppins Test", "x": 24, "y": 24, "parent": null, "props": {"fontFamily": "Poppins", "fontSize": 24, "fontWeight": 600, "fills": ["#0F5132"]}}},
+  {"command": "image.place", "params": {"path": "D:\\Brief\\Landing Page\\assets\\rinjani.jpg", "x": 24, "y": 80, "width": 200, "height": 120}}
+]

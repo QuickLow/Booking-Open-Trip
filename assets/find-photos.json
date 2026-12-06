@@ -1,0 +1,10 @@
+[
+  {"command": "node.find", "params": {"name": "Hero Photo"}},
+  {"command": "node.find", "params": {"name": "mHero Photo"}},
+  {"command": "node.find", "params": {"name": "Card Rinjani Photo"}},
+  {"command": "node.find", "params": {"name": "Card Semeru Photo"}},
+  {"command": "node.find", "params": {"name": "Card Papandayan Photo"}},
+  {"command": "node.find", "params": {"name": "mCard Rinjani Photo"}},
+  {"command": "node.find", "params": {"name": "mCard Semeru Photo"}},
+  {"command": "node.find", "params": {"name": "mCard Papandayan Photo"}}
+]

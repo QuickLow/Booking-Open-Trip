@@ -1,0 +1,10 @@
+[
+  {"command": "image.place", "params": {"path": "D:\\Brief\\Landing Page\\assets\\hero.jpg", "target": 4, "mode": "crop"}},
+  {"command": "image.place", "params": {"path": "D:\\Brief\\Landing Page\\assets\\hero.jpg", "target": 121, "mode": "crop"}},
+  {"command": "image.place", "params": {"path": "D:\\Brief\\Landing Page\\assets\\rinjani.jpg", "target": 25, "mode": "crop"}},
+  {"command": "image.place", "params": {"path": "D:\\Brief\\Landing Page\\assets\\semeru.jpg", "target": 40, "mode": "crop"}},
+  {"command": "image.place", "params": {"path": "D:\\Brief\\Landing Page\\assets\\papandayan.jpg", "target": 55, "mode": "crop"}},
+  {"command": "image.place", "params": {"path": "D:\\Brief\\Landing Page\\assets\\rinjani.jpg", "target": 136, "mode": "crop"}},
+  {"command": "image.place", "params": {"path": "D:\\Brief\\Landing Page\\assets\\semeru.jpg", "target": 149, "mode": "crop"}},
+  {"command": "image.place", "params": {"path": "D:\\Brief\\Landing Page\\assets\\papandayan.jpg", "target": 162, "mode": "crop"}}
+]

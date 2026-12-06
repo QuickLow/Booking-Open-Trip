@@ -1,0 +1,14 @@
+{
+  "name": "gunung-nusantara-backend",
+  "version": "1.0.0",
+  "description": "Backend booking open trip Gunung Nusantara (Express + SQLite)",
+  "main": "server.js",
+  "scripts": {
+    "db:init": "node scripts/init-db.js",
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

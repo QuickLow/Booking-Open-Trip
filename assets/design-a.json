@@ -1,0 +1,2757 @@
+[
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "name": "Desktop — Landing",
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 2360,
+      "props": {
+        "fills": [
+          "#FAFAF9"
+        ]
+      },
+      "children": [
+        {
+          "type": "frame",
+          "name": "01 Hero",
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 620,
+          "props": {
+            "fills": []
+          },
+          "children": [
+            {
+              "type": "rectangle",
+              "name": "Hero Photo",
+              "x": 0,
+              "y": 0,
+              "props": {
+                "fills": [
+                  "#0F5132"
+                ]
+              },
+              "width": 1440,
+              "height": 620
+            },
+            {
+              "type": "rectangle",
+              "name": "Hero Overlay",
+              "x": 0,
+              "y": 0,
+              "props": {
+                "fills": [
+                  "#0F5132"
+                ],
+                "opacity": 0.66
+              },
+              "width": 1440,
+              "height": 620
+            },
+            {
+              "type": "text",
+              "name": "Nav Brand",
+              "text": "Gunung Nusantara",
+              "x": 64,
+              "y": 24,
+              "props": {
+                "fontFamily": "Poppins",
+                "fontSize": 18,
+                "fontWeight": 600,
+                "fills": [
+                  "#FFFFFF"
+                ]
+              }
+            },
+            {
+              "type": "text",
+              "name": "Nav Links",
+              "text": "Trip          Cara Daftar          FAQ          Kontak",
+              "x": 760,
+              "y": 29,
+              "props": {
+                "fontFamily": "Inter",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "opacity": 0.85
+              }
+            },
+            {
+              "type": "frame",
+              "name": "Nav Admin Button",
+              "x": 1276,
+              "y": 18,
+              "width": 100,
+              "height": 38,
+              "props": {
+                "fills": []
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "Nav Admin BG",
+                  "x": 0,
+                  "y": 0,
+                  "props": {
+                    "fills": [
+                      "#FFFFFF1A"
+                    ],
+                    "cornerRadius": 10,
+                    "strokes": [
+                      "#FFFFFF66"
+                    ],
+                    "strokeWeight": 1
+                  },
+                  "width": 100,
+                  "height": 38
+                },
+                {
+                  "type": "text",
+                  "name": "Nav Admin Label",
+                  "text": "Admin",
+                  "x": 0,
+                  "y": 9,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 14,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#FFFFFF"
+                    ],
+                    "width": 100,
+                    "textAutoResize": "height",
+                    "textAlign": "center"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "name": "Hero Eyebrow",
+              "text": "OPEN TRIP DARI MALANG",
+              "x": 64,
+              "y": 168,
+              "props": {
+                "fontFamily": "Inter",
+                "fontSize": 12,
+                "fontWeight": 700,
+                "fills": [
+                  "#F59E0B"
+                ],
+                "letterSpacing": 2
+              }
+            },
+            {
+              "type": "text",
+              "name": "Hero Title",
+              "text": "Pendakian Tanpa Ribet,\nKursi Terjamin.",
+              "x": 64,
+              "y": 196,
+              "props": {
+                "fontFamily": "Poppins",
+                "fontSize": 54,
+                "fontWeight": 700,
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "width": 760,
+                "textAutoResize": "height",
+                "lineHeight": "115%"
+              }
+            },
+            {
+              "type": "text",
+              "name": "Hero Sub",
+              "text": "Pilih jadwal, pesan kursi, dan berangkat. Sisa kuota selalu real-time — tanpa chat bolak-balik.",
+              "x": 64,
+              "y": 352,
+              "props": {
+                "fontFamily": "Inter",
+                "fontSize": 17,
+                "fontWeight": 400,
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "width": 640,
+                "textAutoResize": "height",
+                "opacity": 0.88,
+                "lineHeight": "160%"
+              }
+            },
+            {
+              "type": "frame",
+              "name": "Hero CTA Primary",
+              "x": 64,
+              "y": 436,
+              "width": 200,
+              "height": 54,
+              "props": {
+                "fills": []
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "Hero CTA Primary BG",
+                  "x": 0,
+                  "y": 0,
+                  "props": {
+                    "fills": [
+                      "#F59E0B"
+                    ],
+                    "cornerRadius": 10
+                  },
+                  "width": 200,
+                  "height": 54
+                },
+                {
+                  "type": "text",
+                  "name": "Hero CTA Primary Label",
+                  "text": "Lihat Jadwal",
+                  "x": 0,
+                  "y": 17,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 15,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#1F2937"
+                    ],
+                    "width": 200,
+                    "textAutoResize": "height",
+                    "textAlign": "center"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "Hero CTA Ghost",
+              "x": 280,
+              "y": 436,
+              "width": 236,
+              "height": 54,
+              "props": {
+                "fills": []
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "Hero Ghost BG",
+                  "x": 0,
+                  "y": 0,
+                  "props": {
+                    "fills": [
+                      "#FFFFFF14"
+                    ],
+                    "cornerRadius": 10,
+                    "strokes": [
+                      "#FFFFFF55"
+                    ],
+                    "strokeWeight": 1
+                  },
+                  "width": 236,
+                  "height": 54
+                },
+                {
+                  "type": "text",
+                  "name": "Hero Ghost Label",
+                  "text": "Konsultasi WhatsApp",
+                  "x": 0,
+                  "y": 16,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 15,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#FFFFFF"
+                    ],
+                    "width": 236,
+                    "textAutoResize": "height",
+                    "textAlign": "center"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "name": "Hero Trust",
+              "text": "★ 4.9  ·  2.400+ pendaki  ·  8 tahun beroperasi",
+              "x": 64,
+              "y": 528,
+              "props": {
+                "fontFamily": "Inter",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "opacity": 0.8
+              }
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "name": "02 Trip Populer",
+          "x": 0,
+          "y": 620,
+          "width": 1440,
+          "height": 750,
+          "props": {
+            "fills": []
+          },
+          "children": [
+            {
+              "type": "text",
+              "name": "Trip Heading",
+              "text": "Trip Populer",
+              "x": 64,
+              "y": 66,
+              "props": {
+                "fontFamily": "Poppins",
+                "fontSize": 34,
+                "fontWeight": 700,
+                "fills": [
+                  "#1F2937"
+                ]
+              }
+            },
+            {
+              "type": "text",
+              "name": "Trip Sub",
+              "text": "Jadwal terbaru dengan kuota real-time. Pilih yang cocok, langsung pesan.",
+              "x": 64,
+              "y": 114,
+              "props": {
+                "fontFamily": "Inter",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "fills": [
+                  "#6B7280"
+                ]
+              }
+            },
+            {
+              "type": "frame",
+              "name": "Card Rinjani",
+              "x": 64,
+              "y": 168,
+              "width": 420,
+              "height": 476,
+              "props": {
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "cornerRadius": 16,
+                "strokes": [
+                  "#E5E7EB"
+                ],
+                "strokeWeight": 1,
+                "clip": true
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "Card Rinjani Photo",
+                  "x": 0,
+                  "y": 0,
+                  "props": {
+                    "fills": [
+                      "#CBD5C8"
+                    ],
+                    "cornerRadius": [
+                      16,
+                      16,
+                      0,
+                      0
+                    ]
+                  },
+                  "width": 420,
+                  "height": 230
+                },
+                {
+                  "type": "frame",
+                  "name": "Card Rinjani Badge",
+                  "x": 16,
+                  "y": 16,
+                  "width": 84,
+                  "height": 28,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "Card Rinjani Badge BG",
+                      "x": 0,
+                      "y": 0,
+                      "props": {
+                        "fills": [
+                          "#F59E0B"
+                        ],
+                        "cornerRadius": 999
+                      },
+                      "width": 84,
+                      "height": 28
+                    },
+                    {
+                      "type": "text",
+                      "name": "Card Rinjani Badge Text",
+                      "text": "Sisa 4",
+                      "x": 0,
+                      "y": 5,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 12,
+                        "fontWeight": 600,
+                        "fills": [
+                          "#1F2937"
+                        ],
+                        "width": 84,
+                        "textAutoResize": "height",
+                        "textAlign": "center"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "name": "Card Rinjani Title",
+                  "text": "Rinjani 3H2M",
+                  "x": 20,
+                  "y": 246,
+                  "props": {
+                    "fontFamily": "Poppins",
+                    "fontSize": 21,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Card Rinjani Meta",
+                  "text": "Gunung Rinjani · 3 hari 2 malam",
+                  "x": 20,
+                  "y": 280,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 13,
+                    "fontWeight": 500,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Card Rinjani Price",
+                  "text": "Rp 1.850.000",
+                  "x": 20,
+                  "y": 312,
+                  "props": {
+                    "fontFamily": "Poppins",
+                    "fontSize": 22,
+                    "fontWeight": 700,
+                    "fills": [
+                      "#0F5132"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Card Rinjani Unit",
+                  "text": "per kursi",
+                  "x": 20,
+                  "y": 342,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "name": "Card Rinjani Bar Track",
+                  "x": 20,
+                  "y": 372,
+                  "props": {
+                    "fills": [
+                      "#E5E7EB"
+                    ],
+                    "cornerRadius": 4
+                  },
+                  "width": 380,
+                  "height": 8
+                },
+                {
+                  "type": "rectangle",
+                  "name": "Card Rinjani Bar Fill",
+                  "x": 20,
+                  "y": 372,
+                  "props": {
+                    "fills": [
+                      "#1B7A43"
+                    ],
+                    "cornerRadius": 4
+                  },
+                  "width": 279,
+                  "height": 8
+                },
+                {
+                  "type": "text",
+                  "name": "Card Rinjani Bar Label",
+                  "text": "Sisa 4 dari 15 kursi",
+                  "x": 20,
+                  "y": 390,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 500,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "frame",
+                  "name": "Card Rinjani CTA",
+                  "x": 20,
+                  "y": 416,
+                  "width": 380,
+                  "height": 44,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "Card Rinjani CTA BG",
+                      "x": 0,
+                      "y": 0,
+                      "props": {
+                        "fills": [
+                          "#1B7A43"
+                        ],
+                        "cornerRadius": 10
+                      },
+                      "width": 380,
+                      "height": 44
+                    },
+                    {
+                      "type": "text",
+                      "name": "Card Rinjani CTA Label",
+                      "text": "Pesan",
+                      "x": 0,
+                      "y": 12,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 15,
+                        "fontWeight": 600,
+                        "fills": [
+                          "#FFFFFF"
+                        ],
+                        "width": 380,
+                        "textAutoResize": "height",
+                        "textAlign": "center"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "Card Semeru",
+              "x": 510,
+              "y": 168,
+              "width": 420,
+              "height": 476,
+              "props": {
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "cornerRadius": 16,
+                "strokes": [
+                  "#E5E7EB"
+                ],
+                "strokeWeight": 1,
+                "clip": true
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "Card Semeru Photo",
+                  "x": 0,
+                  "y": 0,
+                  "props": {
+                    "fills": [
+                      "#CBD5C8"
+                    ],
+                    "cornerRadius": [
+                      16,
+                      16,
+                      0,
+                      0
+                    ]
+                  },
+                  "width": 420,
+                  "height": 230
+                },
+                {
+                  "type": "frame",
+                  "name": "Card Semeru Badge",
+                  "x": 16,
+                  "y": 16,
+                  "width": 84,
+                  "height": 28,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "Card Semeru Badge BG",
+                      "x": 0,
+                      "y": 0,
+                      "props": {
+                        "fills": [
+                          "#F59E0B"
+                        ],
+                        "cornerRadius": 999
+                      },
+                      "width": 84,
+                      "height": 28
+                    },
+                    {
+                      "type": "text",
+                      "name": "Card Semeru Badge Text",
+                      "text": "Sisa 5",
+                      "x": 0,
+                      "y": 5,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 12,
+                        "fontWeight": 600,
+                        "fills": [
+                          "#1F2937"
+                        ],
+                        "width": 84,
+                        "textAutoResize": "height",
+                        "textAlign": "center"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "name": "Card Semeru Title",
+                  "text": "Semeru 2H1M",
+                  "x": 20,
+                  "y": 246,
+                  "props": {
+                    "fontFamily": "Poppins",
+                    "fontSize": 21,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Card Semeru Meta",
+                  "text": "Gunung Semeru · 2 hari 1 malam",
+                  "x": 20,
+                  "y": 280,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 13,
+                    "fontWeight": 500,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Card Semeru Price",
+                  "text": "Rp 1.250.000",
+                  "x": 20,
+                  "y": 312,
+                  "props": {
+                    "fontFamily": "Poppins",
+                    "fontSize": 22,
+                    "fontWeight": 700,
+                    "fills": [
+                      "#0F5132"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Card Semeru Unit",
+                  "text": "per kursi",
+                  "x": 20,
+                  "y": 342,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "name": "Card Semeru Bar Track",
+                  "x": 20,
+                  "y": 372,
+                  "props": {
+                    "fills": [
+                      "#E5E7EB"
+                    ],
+                    "cornerRadius": 4
+                  },
+                  "width": 380,
+                  "height": 8
+                },
+                {
+                  "type": "rectangle",
+                  "name": "Card Semeru Bar Fill",
+                  "x": 20,
+                  "y": 372,
+                  "props": {
+                    "fills": [
+                      "#1B7A43"
+                    ],
+                    "cornerRadius": 4
+                  },
+                  "width": 222,
+                  "height": 8
+                },
+                {
+                  "type": "text",
+                  "name": "Card Semeru Bar Label",
+                  "text": "Sisa 5 dari 12 kursi",
+                  "x": 20,
+                  "y": 390,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 500,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "frame",
+                  "name": "Card Semeru CTA",
+                  "x": 20,
+                  "y": 416,
+                  "width": 380,
+                  "height": 44,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "Card Semeru CTA BG",
+                      "x": 0,
+                      "y": 0,
+                      "props": {
+                        "fills": [
+                          "#1B7A43"
+                        ],
+                        "cornerRadius": 10
+                      },
+                      "width": 380,
+                      "height": 44
+                    },
+                    {
+                      "type": "text",
+                      "name": "Card Semeru CTA Label",
+                      "text": "Pesan",
+                      "x": 0,
+                      "y": 12,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 15,
+                        "fontWeight": 600,
+                        "fills": [
+                          "#FFFFFF"
+                        ],
+                        "width": 380,
+                        "textAutoResize": "height",
+                        "textAlign": "center"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "Card Papandayan",
+              "x": 956,
+              "y": 168,
+              "width": 420,
+              "height": 476,
+              "props": {
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "cornerRadius": 16,
+                "strokes": [
+                  "#E5E7EB"
+                ],
+                "strokeWeight": 1,
+                "clip": true
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "Card Papandayan Photo",
+                  "x": 0,
+                  "y": 0,
+                  "props": {
+                    "fills": [
+                      "#CBD5C8"
+                    ],
+                    "cornerRadius": [
+                      16,
+                      16,
+                      0,
+                      0
+                    ]
+                  },
+                  "width": 420,
+                  "height": 230
+                },
+                {
+                  "type": "frame",
+                  "name": "Card Papandayan Badge",
+                  "x": 16,
+                  "y": 16,
+                  "width": 84,
+                  "height": 28,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "Card Papandayan Badge BG",
+                      "x": 0,
+                      "y": 0,
+                      "props": {
+                        "fills": [
+                          "#F59E0B"
+                        ],
+                        "cornerRadius": 999
+                      },
+                      "width": 84,
+                      "height": 28
+                    },
+                    {
+                      "type": "text",
+                      "name": "Card Papandayan Badge Text",
+                      "text": "Sisa 16",
+                      "x": 0,
+                      "y": 5,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 12,
+                        "fontWeight": 600,
+                        "fills": [
+                          "#1F2937"
+                        ],
+                        "width": 84,
+                        "textAutoResize": "height",
+                        "textAlign": "center"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "name": "Card Papandayan Title",
+                  "text": "Papandayan 1H",
+                  "x": 20,
+                  "y": 246,
+                  "props": {
+                    "fontFamily": "Poppins",
+                    "fontSize": 21,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Card Papandayan Meta",
+                  "text": "Gunung Papandayan · 1 hari",
+                  "x": 20,
+                  "y": 280,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 13,
+                    "fontWeight": 500,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Card Papandayan Price",
+                  "text": "Rp 450.000",
+                  "x": 20,
+                  "y": 312,
+                  "props": {
+                    "fontFamily": "Poppins",
+                    "fontSize": 22,
+                    "fontWeight": 700,
+                    "fills": [
+                      "#0F5132"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Card Papandayan Unit",
+                  "text": "per kursi",
+                  "x": 20,
+                  "y": 342,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "name": "Card Papandayan Bar Track",
+                  "x": 20,
+                  "y": 372,
+                  "props": {
+                    "fills": [
+                      "#E5E7EB"
+                    ],
+                    "cornerRadius": 4
+                  },
+                  "width": 380,
+                  "height": 8
+                },
+                {
+                  "type": "rectangle",
+                  "name": "Card Papandayan Bar Fill",
+                  "x": 20,
+                  "y": 372,
+                  "props": {
+                    "fills": [
+                      "#1B7A43"
+                    ],
+                    "cornerRadius": 4
+                  },
+                  "width": 76,
+                  "height": 8
+                },
+                {
+                  "type": "text",
+                  "name": "Card Papandayan Bar Label",
+                  "text": "Sisa 16 dari 20 kursi",
+                  "x": 20,
+                  "y": 390,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 500,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "frame",
+                  "name": "Card Papandayan CTA",
+                  "x": 20,
+                  "y": 416,
+                  "width": 380,
+                  "height": 44,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "Card Papandayan CTA BG",
+                      "x": 0,
+                      "y": 0,
+                      "props": {
+                        "fills": [
+                          "#F59E0B"
+                        ],
+                        "cornerRadius": 10
+                      },
+                      "width": 380,
+                      "height": 44
+                    },
+                    {
+                      "type": "text",
+                      "name": "Card Papandayan CTA Label",
+                      "text": "Pesan",
+                      "x": 0,
+                      "y": 12,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 15,
+                        "fontWeight": 600,
+                        "fills": [
+                          "#1F2937"
+                        ],
+                        "width": 380,
+                        "textAutoResize": "height",
+                        "textAlign": "center"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "name": "03 Kenapa Kami",
+          "x": 0,
+          "y": 1370,
+          "width": 1440,
+          "height": 280,
+          "props": {
+            "fills": []
+          },
+          "children": [
+            {
+              "type": "text",
+              "name": "Why Heading",
+              "text": "Kenapa Pilih Kami",
+              "x": 64,
+              "y": 36,
+              "props": {
+                "fontFamily": "Poppins",
+                "fontSize": 32,
+                "fontWeight": 700,
+                "fills": [
+                  "#1F2937"
+                ]
+              }
+            },
+            {
+              "type": "text",
+              "name": "Why Sub",
+              "text": "Dipercaya ribuan pendaki dari kota-kota besar di Jawa.",
+              "x": 64,
+              "y": 84,
+              "props": {
+                "fontFamily": "Inter",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "fills": [
+                  "#6B7280"
+                ]
+              }
+            },
+            {
+              "type": "frame",
+              "name": "Why Item 1",
+              "x": 64,
+              "y": 150,
+              "width": 380,
+              "height": 90,
+              "props": {
+                "fills": []
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "Why Icon Kuota Real-time",
+                  "x": 0,
+                  "y": 0,
+                  "props": {
+                    "fills": [
+                      "#DCFCE7"
+                    ],
+                    "cornerRadius": 26
+                  },
+                  "width": 52,
+                  "height": 52
+                },
+                {
+                  "type": "text",
+                  "name": "Why Icon Text Kuota Real-time",
+                  "text": "✓",
+                  "x": 0,
+                  "y": 12,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 22,
+                    "fontWeight": 700,
+                    "fills": [
+                      "#1B7A43"
+                    ],
+                    "width": 52,
+                    "textAutoResize": "height",
+                    "textAlign": "center"
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Why Title Kuota Real-time",
+                  "text": "Kuota Real-time",
+                  "x": 68,
+                  "y": -2,
+                  "props": {
+                    "fontFamily": "Poppins",
+                    "fontSize": 18,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Why Body Kuota Real-time",
+                  "text": "Kursi terkunci saat kamu pesan — tidak pernah overbooking.",
+                  "x": 68,
+                  "y": 28,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 14,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#6B7280"
+                    ],
+                    "width": 300,
+                    "textAutoResize": "height",
+                    "lineHeight": "160%"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "Why Item 2",
+              "x": 510,
+              "y": 150,
+              "width": 380,
+              "height": 90,
+              "props": {
+                "fills": []
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "Why Icon Guide Berpengalaman",
+                  "x": 0,
+                  "y": 0,
+                  "props": {
+                    "fills": [
+                      "#DCFCE7"
+                    ],
+                    "cornerRadius": 26
+                  },
+                  "width": 52,
+                  "height": 52
+                },
+                {
+                  "type": "text",
+                  "name": "Why Icon Text Guide Berpengalaman",
+                  "text": "✓",
+                  "x": 0,
+                  "y": 12,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 22,
+                    "fontWeight": 700,
+                    "fills": [
+                      "#1B7A43"
+                    ],
+                    "width": 52,
+                    "textAutoResize": "height",
+                    "textAlign": "center"
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Why Title Guide Berpengalaman",
+                  "text": "Guide Berpengalaman",
+                  "x": 68,
+                  "y": -2,
+                  "props": {
+                    "fontFamily": "Poppins",
+                    "fontSize": 18,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Why Body Guide Berpengalaman",
+                  "text": "Pemandu lokal bersertifikat di setiap keberangkatan.",
+                  "x": 68,
+                  "y": 28,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 14,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#6B7280"
+                    ],
+                    "width": 300,
+                    "textAutoResize": "height",
+                    "lineHeight": "160%"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "Why Item 3",
+              "x": 956,
+              "y": 150,
+              "width": 380,
+              "height": 90,
+              "props": {
+                "fills": []
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "Why Icon Bayar Fleksibel",
+                  "x": 0,
+                  "y": 0,
+                  "props": {
+                    "fills": [
+                      "#DCFCE7"
+                    ],
+                    "cornerRadius": 26
+                  },
+                  "width": 52,
+                  "height": 52
+                },
+                {
+                  "type": "text",
+                  "name": "Why Icon Text Bayar Fleksibel",
+                  "text": "✓",
+                  "x": 0,
+                  "y": 12,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 22,
+                    "fontWeight": 700,
+                    "fills": [
+                      "#1B7A43"
+                    ],
+                    "width": 52,
+                    "textAutoResize": "height",
+                    "textAlign": "center"
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Why Title Bayar Fleksibel",
+                  "text": "Bayar Fleksibel",
+                  "x": 68,
+                  "y": -2,
+                  "props": {
+                    "fontFamily": "Poppins",
+                    "fontSize": 18,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Why Body Bayar Fleksibel",
+                  "text": "DP dulu, pelunasan mendekati hari keberangkatan.",
+                  "x": 68,
+                  "y": 28,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 14,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#6B7280"
+                    ],
+                    "width": 300,
+                    "textAutoResize": "height",
+                    "lineHeight": "160%"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "name": "04 Testimoni",
+          "x": 0,
+          "y": 1650,
+          "width": 1440,
+          "height": 290,
+          "props": {
+            "fills": []
+          },
+          "children": [
+            {
+              "type": "text",
+              "name": "Testi Heading",
+              "text": "Kata Mereka",
+              "x": 64,
+              "y": 26,
+              "props": {
+                "fontFamily": "Poppins",
+                "fontSize": 32,
+                "fontWeight": 700,
+                "fills": [
+                  "#1F2937"
+                ]
+              }
+            },
+            {
+              "type": "frame",
+              "name": "Testi Rani Kusuma",
+              "x": 64,
+              "y": 100,
+              "width": 420,
+              "height": 176,
+              "props": {
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "cornerRadius": 16,
+                "strokes": [
+                  "#E5E7EB"
+                ],
+                "strokeWeight": 1
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "name": "Testi Stars Rani Kusuma",
+                  "text": "★★★★★",
+                  "x": 24,
+                  "y": 22,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 14,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#F59E0B"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Testi Quote Rani Kusuma",
+                  "text": "\"Kuotanya jelas, jadi tidak deg-degan kursi keburu habis. Pesan 5 menit langsung dapat nomor.\"",
+                  "x": 24,
+                  "y": 50,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 15,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#1F2937"
+                    ],
+                    "width": 372,
+                    "textAutoResize": "height",
+                    "lineHeight": "155%"
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Testi Name Rani Kusuma",
+                  "text": "Rani Kusuma",
+                  "x": 24,
+                  "y": 118,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 14,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Testi Role Rani Kusuma",
+                  "text": "Pendaki Rinjani",
+                  "x": 24,
+                  "y": 140,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "Testi Dimas Pratama",
+              "x": 510,
+              "y": 100,
+              "width": 420,
+              "height": 176,
+              "props": {
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "cornerRadius": 16,
+                "strokes": [
+                  "#E5E7EB"
+                ],
+                "strokeWeight": 1
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "name": "Testi Stars Dimas Pratama",
+                  "text": "★★★★★",
+                  "x": 24,
+                  "y": 22,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 14,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#F59E0B"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Testi Quote Dimas Pratama",
+                  "text": "\"Admin cepat balas dan status pembayaran transparan. Nggak perlu chat panjang.\"",
+                  "x": 24,
+                  "y": 50,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 15,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#1F2937"
+                    ],
+                    "width": 372,
+                    "textAutoResize": "height",
+                    "lineHeight": "155%"
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Testi Name Dimas Pratama",
+                  "text": "Dimas Pratama",
+                  "x": 24,
+                  "y": 118,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 14,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Testi Role Dimas Pratama",
+                  "text": "Pendaki Semeru",
+                  "x": 24,
+                  "y": 140,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "Testi Ayu Lestari",
+              "x": 956,
+              "y": 100,
+              "width": 420,
+              "height": 176,
+              "props": {
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "cornerRadius": 16,
+                "strokes": [
+                  "#E5E7EB"
+                ],
+                "strokeWeight": 1
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "name": "Testi Stars Ayu Lestari",
+                  "text": "★★★★★",
+                  "x": 24,
+                  "y": 22,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 14,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#F59E0B"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Testi Quote Ayu Lestari",
+                  "text": "\"Pertama kali naik gunung, guide-nya sabar dan itinerary jelas.\"",
+                  "x": 24,
+                  "y": 50,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 15,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#1F2937"
+                    ],
+                    "width": 372,
+                    "textAutoResize": "height",
+                    "lineHeight": "155%"
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Testi Name Ayu Lestari",
+                  "text": "Ayu Lestari",
+                  "x": 24,
+                  "y": 118,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 14,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Testi Role Ayu Lestari",
+                  "text": "Pendaki Papandayan",
+                  "x": 24,
+                  "y": 140,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "name": "05 CTA",
+          "x": 0,
+          "y": 1940,
+          "width": 1440,
+          "height": 200,
+          "props": {
+            "fills": []
+          },
+          "children": [
+            {
+              "type": "rectangle",
+              "name": "CTA BG",
+              "x": 64,
+              "y": 24,
+              "props": {
+                "fills": [
+                  "#1B7A43"
+                ],
+                "cornerRadius": 20
+              },
+              "width": 1312,
+              "height": 156
+            },
+            {
+              "type": "text",
+              "name": "CTA Title",
+              "text": "Siap mendaki bareng kami?",
+              "x": 112,
+              "y": 58,
+              "props": {
+                "fontFamily": "Poppins",
+                "fontSize": 30,
+                "fontWeight": 700,
+                "fills": [
+                  "#FFFFFF"
+                ]
+              }
+            },
+            {
+              "type": "text",
+              "name": "CTA Sub",
+              "text": "Kuota langsung dicek, balasan cepat via WhatsApp.",
+              "x": 112,
+              "y": 104,
+              "props": {
+                "fontFamily": "Inter",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "opacity": 0.85
+              }
+            },
+            {
+              "type": "frame",
+              "name": "CTA Button",
+              "x": 1056,
+              "y": 78,
+              "width": 244,
+              "height": 50,
+              "props": {
+                "fills": []
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "CTA Button BG",
+                  "x": 0,
+                  "y": 0,
+                  "props": {
+                    "fills": [
+                      "#F59E0B"
+                    ],
+                    "cornerRadius": 10
+                  },
+                  "width": 244,
+                  "height": 50
+                },
+                {
+                  "type": "text",
+                  "name": "CTA Button Label",
+                  "text": "Chat WhatsApp",
+                  "x": 0,
+                  "y": 15,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 15,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#1F2937"
+                    ],
+                    "width": 244,
+                    "textAutoResize": "height",
+                    "textAlign": "center"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "name": "06 Footer",
+          "x": 0,
+          "y": 2140,
+          "width": 1440,
+          "height": 220,
+          "props": {
+            "fills": []
+          },
+          "children": [
+            {
+              "type": "rectangle",
+              "name": "Footer BG",
+              "x": 0,
+              "y": 0,
+              "props": {
+                "fills": [
+                  "#0F5132"
+                ]
+              },
+              "width": 1440,
+              "height": 220
+            },
+            {
+              "type": "text",
+              "name": "Footer Brand",
+              "text": "Gunung Nusantara Trip",
+              "x": 64,
+              "y": 40,
+              "props": {
+                "fontFamily": "Poppins",
+                "fontSize": 18,
+                "fontWeight": 600,
+                "fills": [
+                  "#FFFFFF"
+                ]
+              }
+            },
+            {
+              "type": "text",
+              "name": "Footer Address",
+              "text": "Jl. Semeru No. 12, Malang, Jawa Timur",
+              "x": 64,
+              "y": 74,
+              "props": {
+                "fontFamily": "Inter",
+                "fontSize": 14,
+                "fontWeight": 400,
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "opacity": 0.72
+              }
+            },
+            {
+              "type": "text",
+              "name": "Footer Hours",
+              "text": "Senin–Sabtu · 08.00–20.00 WIB",
+              "x": 64,
+              "y": 98,
+              "props": {
+                "fontFamily": "Inter",
+                "fontSize": 14,
+                "fontWeight": 400,
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "opacity": 0.72
+              }
+            },
+            {
+              "type": "text",
+              "name": "Footer WA",
+              "text": "WA 0812-3456-7890",
+              "x": 1080,
+              "y": 40,
+              "props": {
+                "fontFamily": "Inter",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "width": 296,
+                "textAutoResize": "height"
+              }
+            },
+            {
+              "type": "text",
+              "name": "Footer IG",
+              "text": "@gunungnusantara",
+              "x": 1080,
+              "y": 66,
+              "props": {
+                "fontFamily": "Inter",
+                "fontSize": 14,
+                "fontWeight": 400,
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "width": 296,
+                "textAutoResize": "height",
+                "opacity": 0.72
+              }
+            },
+            {
+              "type": "text",
+              "name": "Footer Copy",
+              "text": "© 2026 Gunung Nusantara Trip. Semua hak dilindungi.",
+              "x": 64,
+              "y": 170,
+              "props": {
+                "fontFamily": "Inter",
+                "fontSize": 12,
+                "fontWeight": 400,
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "opacity": 0.55
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "name": "Mobile — Landing",
+      "x": 1520,
+      "y": 0,
+      "width": 390,
+      "height": 2130,
+      "props": {
+        "fills": [
+          "#FAFAF9"
+        ]
+      },
+      "children": [
+        {
+          "type": "frame",
+          "name": "m01 Hero",
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 470,
+          "props": {
+            "fills": []
+          },
+          "children": [
+            {
+              "type": "rectangle",
+              "name": "mHero Photo",
+              "x": 0,
+              "y": 0,
+              "props": {
+                "fills": [
+                  "#0F5132"
+                ]
+              },
+              "width": 390,
+              "height": 470
+            },
+            {
+              "type": "rectangle",
+              "name": "mHero Overlay",
+              "x": 0,
+              "y": 0,
+              "props": {
+                "fills": [
+                  "#0F5132"
+                ],
+                "opacity": 0.66
+              },
+              "width": 390,
+              "height": 470
+            },
+            {
+              "type": "text",
+              "name": "mNav Brand",
+              "text": "Gunung Nusantara",
+              "x": 20,
+              "y": 18,
+              "props": {
+                "fontFamily": "Poppins",
+                "fontSize": 16,
+                "fontWeight": 600,
+                "fills": [
+                  "#FFFFFF"
+                ]
+              }
+            },
+            {
+              "type": "text",
+              "name": "mNav Admin",
+              "text": "Admin",
+              "x": 290,
+              "y": 20,
+              "props": {
+                "fontFamily": "Inter",
+                "fontSize": 13,
+                "fontWeight": 600,
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "width": 80,
+                "textAutoResize": "height",
+                "textAlign": "center",
+                "opacity": 0.85
+              }
+            },
+            {
+              "type": "text",
+              "name": "mHero Eyebrow",
+              "text": "OPEN TRIP DARI MALANG",
+              "x": 20,
+              "y": 96,
+              "props": {
+                "fontFamily": "Inter",
+                "fontSize": 11,
+                "fontWeight": 700,
+                "fills": [
+                  "#F59E0B"
+                ],
+                "letterSpacing": 1.5
+              }
+            },
+            {
+              "type": "text",
+              "name": "mHero Title",
+              "text": "Pendakian Tanpa Ribet, Kursi Terjamin.",
+              "x": 20,
+              "y": 124,
+              "props": {
+                "fontFamily": "Poppins",
+                "fontSize": 30,
+                "fontWeight": 700,
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "width": 340,
+                "textAutoResize": "height",
+                "lineHeight": "118%"
+              }
+            },
+            {
+              "type": "text",
+              "name": "mHero Sub",
+              "text": "Pilih jadwal, pesan kursi, berangkat. Kuota real-time.",
+              "x": 20,
+              "y": 236,
+              "props": {
+                "fontFamily": "Inter",
+                "fontSize": 14,
+                "fontWeight": 400,
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "width": 330,
+                "textAutoResize": "height",
+                "opacity": 0.88,
+                "lineHeight": "155%"
+              }
+            },
+            {
+              "type": "frame",
+              "name": "mHero CTA",
+              "x": 20,
+              "y": 300,
+              "width": 180,
+              "height": 48,
+              "props": {
+                "fills": []
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "mHero CTA BG",
+                  "x": 0,
+                  "y": 0,
+                  "props": {
+                    "fills": [
+                      "#F59E0B"
+                    ],
+                    "cornerRadius": 10
+                  },
+                  "width": 180,
+                  "height": 48
+                },
+                {
+                  "type": "text",
+                  "name": "mHero CTA Label",
+                  "text": "Lihat Jadwal",
+                  "x": 0,
+                  "y": 14,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 15,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#1F2937"
+                    ],
+                    "width": 180,
+                    "textAutoResize": "height",
+                    "textAlign": "center"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "name": "mHero Trust",
+              "text": "★ 4.9 · 2.400+ pendaki",
+              "x": 20,
+              "y": 372,
+              "props": {
+                "fontFamily": "Inter",
+                "fontSize": 12,
+                "fontWeight": 500,
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "opacity": 0.8
+              }
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "name": "m02 Trip",
+          "x": 0,
+          "y": 470,
+          "width": 390,
+          "height": 1440,
+          "props": {
+            "fills": []
+          },
+          "children": [
+            {
+              "type": "text",
+              "name": "mTrip Heading",
+              "text": "Trip Populer",
+              "x": 20,
+              "y": 24,
+              "props": {
+                "fontFamily": "Poppins",
+                "fontSize": 24,
+                "fontWeight": 700,
+                "fills": [
+                  "#1F2937"
+                ]
+              }
+            },
+            {
+              "type": "text",
+              "name": "mTrip Sub",
+              "text": "Kuota real-time, tanpa overbooking.",
+              "x": 20,
+              "y": 60,
+              "props": {
+                "fontFamily": "Inter",
+                "fontSize": 13,
+                "fontWeight": 400,
+                "fills": [
+                  "#6B7280"
+                ]
+              }
+            },
+            {
+              "type": "frame",
+              "name": "mCard Rinjani",
+              "x": 20,
+              "y": 92,
+              "width": 350,
+              "height": 440,
+              "props": {
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "cornerRadius": 16,
+                "strokes": [
+                  "#E5E7EB"
+                ],
+                "strokeWeight": 1,
+                "clip": true
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "mCard Rinjani Photo",
+                  "x": 0,
+                  "y": 0,
+                  "props": {
+                    "fills": [
+                      "#CBD5C8"
+                    ],
+                    "cornerRadius": [
+                      16,
+                      16,
+                      0,
+                      0
+                    ]
+                  },
+                  "width": 350,
+                  "height": 190
+                },
+                {
+                  "type": "frame",
+                  "name": "mCard Rinjani Badge",
+                  "x": 14,
+                  "y": 14,
+                  "width": 84,
+                  "height": 26,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "mCard Rinjani Badge BG",
+                      "x": 0,
+                      "y": 0,
+                      "props": {
+                        "fills": [
+                          "#F59E0B"
+                        ],
+                        "cornerRadius": 999
+                      },
+                      "width": 84,
+                      "height": 26
+                    },
+                    {
+                      "type": "text",
+                      "name": "mCard Rinjani Badge Text",
+                      "text": "Sisa 4",
+                      "x": 0,
+                      "y": 4,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 12,
+                        "fontWeight": 600,
+                        "fills": [
+                          "#1F2937"
+                        ],
+                        "width": 84,
+                        "textAutoResize": "height",
+                        "textAlign": "center"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "name": "mCard Rinjani Title",
+                  "text": "Rinjani 3H2M",
+                  "x": 18,
+                  "y": 204,
+                  "props": {
+                    "fontFamily": "Poppins",
+                    "fontSize": 19,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "mCard Rinjani Meta",
+                  "text": "Gunung Rinjani · 3H2M",
+                  "x": 18,
+                  "y": 234,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 500,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "mCard Rinjani Price",
+                  "text": "Rp 1.850.000",
+                  "x": 18,
+                  "y": 264,
+                  "props": {
+                    "fontFamily": "Poppins",
+                    "fontSize": 19,
+                    "fontWeight": 700,
+                    "fills": [
+                      "#0F5132"
+                    ]
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "name": "mCard Rinjani Bar Track",
+                  "x": 18,
+                  "y": 306,
+                  "props": {
+                    "fills": [
+                      "#E5E7EB"
+                    ],
+                    "cornerRadius": 4
+                  },
+                  "width": 314,
+                  "height": 7
+                },
+                {
+                  "type": "rectangle",
+                  "name": "mCard Rinjani Bar Fill",
+                  "x": 18,
+                  "y": 306,
+                  "props": {
+                    "fills": [
+                      "#1B7A43"
+                    ],
+                    "cornerRadius": 4
+                  },
+                  "width": 230,
+                  "height": 7
+                },
+                {
+                  "type": "frame",
+                  "name": "mCard Rinjani CTA",
+                  "x": 18,
+                  "y": 372,
+                  "width": 314,
+                  "height": 44,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "mCard Rinjani CTA BG",
+                      "x": 0,
+                      "y": 0,
+                      "props": {
+                        "fills": [
+                          "#1B7A43"
+                        ],
+                        "cornerRadius": 10
+                      },
+                      "width": 314,
+                      "height": 44
+                    },
+                    {
+                      "type": "text",
+                      "name": "mCard Rinjani CTA Label",
+                      "text": "Pesan",
+                      "x": 0,
+                      "y": 12,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 15,
+                        "fontWeight": 600,
+                        "fills": [
+                          "#FFFFFF"
+                        ],
+                        "width": 314,
+                        "textAutoResize": "height",
+                        "textAlign": "center"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "mCard Semeru",
+              "x": 20,
+              "y": 548,
+              "width": 350,
+              "height": 440,
+              "props": {
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "cornerRadius": 16,
+                "strokes": [
+                  "#E5E7EB"
+                ],
+                "strokeWeight": 1,
+                "clip": true
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "mCard Semeru Photo",
+                  "x": 0,
+                  "y": 0,
+                  "props": {
+                    "fills": [
+                      "#CBD5C8"
+                    ],
+                    "cornerRadius": [
+                      16,
+                      16,
+                      0,
+                      0
+                    ]
+                  },
+                  "width": 350,
+                  "height": 190
+                },
+                {
+                  "type": "frame",
+                  "name": "mCard Semeru Badge",
+                  "x": 14,
+                  "y": 14,
+                  "width": 84,
+                  "height": 26,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "mCard Semeru Badge BG",
+                      "x": 0,
+                      "y": 0,
+                      "props": {
+                        "fills": [
+                          "#F59E0B"
+                        ],
+                        "cornerRadius": 999
+                      },
+                      "width": 84,
+                      "height": 26
+                    },
+                    {
+                      "type": "text",
+                      "name": "mCard Semeru Badge Text",
+                      "text": "Sisa 5",
+                      "x": 0,
+                      "y": 4,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 12,
+                        "fontWeight": 600,
+                        "fills": [
+                          "#1F2937"
+                        ],
+                        "width": 84,
+                        "textAutoResize": "height",
+                        "textAlign": "center"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "name": "mCard Semeru Title",
+                  "text": "Semeru 2H1M",
+                  "x": 18,
+                  "y": 204,
+                  "props": {
+                    "fontFamily": "Poppins",
+                    "fontSize": 19,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "mCard Semeru Meta",
+                  "text": "Gunung Semeru · 2H1M",
+                  "x": 18,
+                  "y": 234,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 500,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "mCard Semeru Price",
+                  "text": "Rp 1.250.000",
+                  "x": 18,
+                  "y": 264,
+                  "props": {
+                    "fontFamily": "Poppins",
+                    "fontSize": 19,
+                    "fontWeight": 700,
+                    "fills": [
+                      "#0F5132"
+                    ]
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "name": "mCard Semeru Bar Track",
+                  "x": 18,
+                  "y": 306,
+                  "props": {
+                    "fills": [
+                      "#E5E7EB"
+                    ],
+                    "cornerRadius": 4
+                  },
+                  "width": 314,
+                  "height": 7
+                },
+                {
+                  "type": "rectangle",
+                  "name": "mCard Semeru Bar Fill",
+                  "x": 18,
+                  "y": 306,
+                  "props": {
+                    "fills": [
+                      "#1B7A43"
+                    ],
+                    "cornerRadius": 4
+                  },
+                  "width": 183,
+                  "height": 7
+                },
+                {
+                  "type": "frame",
+                  "name": "mCard Semeru CTA",
+                  "x": 18,
+                  "y": 372,
+                  "width": 314,
+                  "height": 44,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "mCard Semeru CTA BG",
+                      "x": 0,
+                      "y": 0,
+                      "props": {
+                        "fills": [
+                          "#1B7A43"
+                        ],
+                        "cornerRadius": 10
+                      },
+                      "width": 314,
+                      "height": 44
+                    },
+                    {
+                      "type": "text",
+                      "name": "mCard Semeru CTA Label",
+                      "text": "Pesan",
+                      "x": 0,
+                      "y": 12,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 15,
+                        "fontWeight": 600,
+                        "fills": [
+                          "#FFFFFF"
+                        ],
+                        "width": 314,
+                        "textAutoResize": "height",
+                        "textAlign": "center"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "mCard Papandayan",
+              "x": 20,
+              "y": 1004,
+              "width": 350,
+              "height": 440,
+              "props": {
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "cornerRadius": 16,
+                "strokes": [
+                  "#E5E7EB"
+                ],
+                "strokeWeight": 1,
+                "clip": true
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "mCard Papandayan Photo",
+                  "x": 0,
+                  "y": 0,
+                  "props": {
+                    "fills": [
+                      "#CBD5C8"
+                    ],
+                    "cornerRadius": [
+                      16,
+                      16,
+                      0,
+                      0
+                    ]
+                  },
+                  "width": 350,
+                  "height": 190
+                },
+                {
+                  "type": "frame",
+                  "name": "mCard Papandayan Badge",
+                  "x": 14,
+                  "y": 14,
+                  "width": 84,
+                  "height": 26,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "mCard Papandayan Badge BG",
+                      "x": 0,
+                      "y": 0,
+                      "props": {
+                        "fills": [
+                          "#F59E0B"
+                        ],
+                        "cornerRadius": 999
+                      },
+                      "width": 84,
+                      "height": 26
+                    },
+                    {
+                      "type": "text",
+                      "name": "mCard Papandayan Badge Text",
+                      "text": "Sisa 16",
+                      "x": 0,
+                      "y": 4,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 12,
+                        "fontWeight": 600,
+                        "fills": [
+                          "#1F2937"
+                        ],
+                        "width": 84,
+                        "textAutoResize": "height",
+                        "textAlign": "center"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "name": "mCard Papandayan Title",
+                  "text": "Papandayan 1H",
+                  "x": 18,
+                  "y": 204,
+                  "props": {
+                    "fontFamily": "Poppins",
+                    "fontSize": 19,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "mCard Papandayan Meta",
+                  "text": "Gunung Papandayan · 1H",
+                  "x": 18,
+                  "y": 234,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 500,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "mCard Papandayan Price",
+                  "text": "Rp 450.000",
+                  "x": 18,
+                  "y": 264,
+                  "props": {
+                    "fontFamily": "Poppins",
+                    "fontSize": 19,
+                    "fontWeight": 700,
+                    "fills": [
+                      "#0F5132"
+                    ]
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "name": "mCard Papandayan Bar Track",
+                  "x": 18,
+                  "y": 306,
+                  "props": {
+                    "fills": [
+                      "#E5E7EB"
+                    ],
+                    "cornerRadius": 4
+                  },
+                  "width": 314,
+                  "height": 7
+                },
+                {
+                  "type": "rectangle",
+                  "name": "mCard Papandayan Bar Fill",
+                  "x": 18,
+                  "y": 306,
+                  "props": {
+                    "fills": [
+                      "#1B7A43"
+                    ],
+                    "cornerRadius": 4
+                  },
+                  "width": 63,
+                  "height": 7
+                },
+                {
+                  "type": "frame",
+                  "name": "mCard Papandayan CTA",
+                  "x": 18,
+                  "y": 372,
+                  "width": 314,
+                  "height": 44,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "mCard Papandayan CTA BG",
+                      "x": 0,
+                      "y": 0,
+                      "props": {
+                        "fills": [
+                          "#1B7A43"
+                        ],
+                        "cornerRadius": 10
+                      },
+                      "width": 314,
+                      "height": 44
+                    },
+                    {
+                      "type": "text",
+                      "name": "mCard Papandayan CTA Label",
+                      "text": "Pesan",
+                      "x": 0,
+                      "y": 12,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 15,
+                        "fontWeight": 600,
+                        "fills": [
+                          "#FFFFFF"
+                        ],
+                        "width": 314,
+                        "textAutoResize": "height",
+                        "textAlign": "center"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "name": "m03 Footer",
+          "x": 0,
+          "y": 1910,
+          "width": 390,
+          "height": 150,
+          "props": {
+            "fills": []
+          },
+          "children": [
+            {
+              "type": "rectangle",
+              "name": "mFooter BG",
+              "x": 0,
+              "y": 0,
+              "props": {
+                "fills": [
+                  "#0F5132"
+                ]
+              },
+              "width": 390,
+              "height": 150
+            },
+            {
+              "type": "text",
+              "name": "mFooter Brand",
+              "text": "Gunung Nusantara Trip",
+              "x": 20,
+              "y": 28,
+              "props": {
+                "fontFamily": "Poppins",
+                "fontSize": 15,
+                "fontWeight": 600,
+                "fills": [
+                  "#FFFFFF"
+                ]
+              }
+            },
+            {
+              "type": "text",
+              "name": "mFooter Addr",
+              "text": "Malang, Jawa Timur · WA 0812-3456-7890",
+              "x": 20,
+              "y": 56,
+              "props": {
+                "fontFamily": "Inter",
+                "fontSize": 12,
+                "fontWeight": 400,
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "opacity": 0.72
+              }
+            },
+            {
+              "type": "text",
+              "name": "mFooter Copy",
+              "text": "© 2026 Gunung Nusantara Trip",
+              "x": 20,
+              "y": 110,
+              "props": {
+                "fontFamily": "Inter",
+                "fontSize": 11,
+                "fontWeight": 400,
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "opacity": 0.5
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

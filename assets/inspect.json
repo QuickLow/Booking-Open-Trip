@@ -1,0 +1,7 @@
+[
+  {"command": "node.find", "params": {"name": "Hero Title"}},
+  {"command": "node.find", "params": {"name": "Hero Sub"}},
+  {"command": "node.find", "params": {"name": "Why Title Kuota Real-time"}},
+  {"command": "node.get", "params": {"id": 12}},
+  {"command": "node.get", "params": {"id": 74}}
+]

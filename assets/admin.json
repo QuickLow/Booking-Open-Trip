@@ -1,0 +1,3986 @@
+[
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "name": "Desktop — Admin Pemesanan",
+      "x": 2000,
+      "y": 0,
+      "width": 1440,
+      "height": 900,
+      "props": {
+        "fills": [
+          "#FAFAF9"
+        ]
+      },
+      "children": [
+        {
+          "type": "frame",
+          "name": "Navbar",
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 64,
+          "props": {
+            "fills": []
+          },
+          "children": [
+            {
+              "type": "rectangle",
+              "name": "Navbar BG",
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 64,
+              "props": {
+                "fills": [
+                  "#0F5132"
+                ]
+              }
+            },
+            {
+              "type": "text",
+              "name": "Navbar Brand",
+              "text": "Gunung Nusantara",
+              "x": 64,
+              "y": 21,
+              "props": {
+                "fontFamily": "Poppins",
+                "fontSize": 17,
+                "fontWeight": 600,
+                "fills": [
+                  "#FFFFFF"
+                ]
+              }
+            },
+            {
+              "type": "text",
+              "name": "Navbar Links",
+              "text": "Trip          Cara Daftar          FAQ          Kontak",
+              "x": 800,
+              "y": 25,
+              "props": {
+                "fontFamily": "Inter",
+                "fontSize": 13,
+                "fontWeight": 500,
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "opacity": 0.8
+              }
+            },
+            {
+              "type": "frame",
+              "name": "Navbar Admin",
+              "x": 1280,
+              "y": 16,
+              "width": 96,
+              "height": 32,
+              "props": {
+                "fills": []
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "Navbar Admin BG",
+                  "x": 0,
+                  "y": 0,
+                  "width": 96,
+                  "height": 32,
+                  "props": {
+                    "fills": [
+                      "#FFFFFF1A"
+                    ],
+                    "cornerRadius": 8,
+                    "strokes": [
+                      "#FFFFFF55"
+                    ],
+                    "strokeWeight": 1
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Navbar Admin Label",
+                  "text": "Admin",
+                  "x": 0,
+                  "y": 7,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 13,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#FFFFFF"
+                    ],
+                    "width": 96,
+                    "textAutoResize": "height",
+                    "textAlign": "center"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "name": "Header",
+          "x": 0,
+          "y": 64,
+          "width": 1440,
+          "height": 132,
+          "props": {
+            "fills": []
+          },
+          "children": [
+            {
+              "type": "text",
+              "name": "Header Title",
+              "text": "Panel Admin",
+              "x": 64,
+              "y": 34,
+              "props": {
+                "fontFamily": "Poppins",
+                "fontSize": 30,
+                "fontWeight": 700,
+                "fills": [
+                  "#1F2937"
+                ]
+              }
+            },
+            {
+              "type": "text",
+              "name": "Header Sub",
+              "text": "Kelola pemesanan peserta dan status pembayaran.",
+              "x": 64,
+              "y": 78,
+              "props": {
+                "fontFamily": "Inter",
+                "fontSize": 14,
+                "fontWeight": 400,
+                "fills": [
+                  "#6B7280"
+                ]
+              }
+            },
+            {
+              "type": "frame",
+              "name": "Segmented",
+              "x": 900,
+              "y": 46,
+              "width": 380,
+              "height": 40,
+              "props": {
+                "fills": []
+              },
+              "children": [
+                {
+                  "type": "frame",
+                  "name": "Tab Pemesanan",
+                  "x": 0,
+                  "y": 0,
+                  "width": 170,
+                  "height": 40,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "Tab BG Pemesanan",
+                      "x": 0,
+                      "y": 0,
+                      "width": 170,
+                      "height": 40,
+                      "props": {
+                        "fills": [
+                          "#1B7A43"
+                        ],
+                        "cornerRadius": 9
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "Tab Label Pemesanan",
+                      "text": "Pemesanan",
+                      "x": 0,
+                      "y": 10,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 14,
+                        "fontWeight": 600,
+                        "fills": [
+                          "#FFFFFF"
+                        ],
+                        "width": 170,
+                        "textAutoResize": "height",
+                        "textAlign": "center"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "name": "Tab Kuota Jadwal",
+                  "x": 180,
+                  "y": 0,
+                  "width": 200,
+                  "height": 40,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "Tab BG Kuota Jadwal",
+                      "x": 0,
+                      "y": 0,
+                      "width": 200,
+                      "height": 40,
+                      "props": {
+                        "fills": [
+                          "#FFFFFF"
+                        ],
+                        "cornerRadius": 9,
+                        "strokes": [
+                          "#E5E7EB"
+                        ],
+                        "strokeWeight": 1
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "Tab Label Kuota Jadwal",
+                      "text": "Kuota Jadwal",
+                      "x": 0,
+                      "y": 10,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 14,
+                        "fontWeight": 500,
+                        "fills": [
+                          "#6B7280"
+                        ],
+                        "width": 200,
+                        "textAutoResize": "height",
+                        "textAlign": "center"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "Logout",
+              "x": 1304,
+              "y": 46,
+              "width": 96,
+              "height": 40,
+              "props": {
+                "fills": []
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "Logout BG",
+                  "x": 0,
+                  "y": 0,
+                  "width": 96,
+                  "height": 40,
+                  "props": {
+                    "fills": [
+                      "#FFFFFF"
+                    ],
+                    "cornerRadius": 9,
+                    "strokes": [
+                      "#E5E7EB"
+                    ],
+                    "strokeWeight": 1
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Logout Label",
+                  "text": "Keluar",
+                  "x": 0,
+                  "y": 10,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 14,
+                    "fontWeight": 500,
+                    "fills": [
+                      "#6B7280"
+                    ],
+                    "width": 96,
+                    "textAutoResize": "height",
+                    "textAlign": "center"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "name": "Stats",
+          "x": 0,
+          "y": 212,
+          "width": 1440,
+          "height": 96,
+          "props": {
+            "fills": []
+          },
+          "children": [
+            {
+              "type": "frame",
+              "name": "Stat Total Pemesanan",
+              "x": 64,
+              "y": 0,
+              "width": 310,
+              "height": 96,
+              "props": {
+                "fills": []
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "Stat BG Total Pemesanan",
+                  "x": 0,
+                  "y": 0,
+                  "width": 310,
+                  "height": 96,
+                  "props": {
+                    "fills": [
+                      "#FFFFFF"
+                    ],
+                    "cornerRadius": 14,
+                    "strokes": [
+                      "#E5E7EB"
+                    ],
+                    "strokeWeight": 1
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Stat Label Total Pemesanan",
+                  "text": "Total Pemesanan",
+                  "x": 20,
+                  "y": 18,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 500,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Stat Value Total Pemesanan",
+                  "text": "24",
+                  "x": 20,
+                  "y": 40,
+                  "props": {
+                    "fontFamily": "Poppins",
+                    "fontSize": 26,
+                    "fontWeight": 700,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Stat Trend Total Pemesanan",
+                  "text": "bulan ini",
+                  "x": 20,
+                  "y": 72,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 11,
+                    "fontWeight": 500,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "Stat Menunggu Pembayaran",
+              "x": 406,
+              "y": 0,
+              "width": 310,
+              "height": 96,
+              "props": {
+                "fills": []
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "Stat BG Menunggu Pembayaran",
+                  "x": 0,
+                  "y": 0,
+                  "width": 310,
+                  "height": 96,
+                  "props": {
+                    "fills": [
+                      "#FFFFFF"
+                    ],
+                    "cornerRadius": 14,
+                    "strokes": [
+                      "#E5E7EB"
+                    ],
+                    "strokeWeight": 1
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Stat Label Menunggu Pembayaran",
+                  "text": "Menunggu Pembayaran",
+                  "x": 20,
+                  "y": 18,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 500,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Stat Value Menunggu Pembayaran",
+                  "text": "6",
+                  "x": 20,
+                  "y": 40,
+                  "props": {
+                    "fontFamily": "Poppins",
+                    "fontSize": 26,
+                    "fontWeight": 700,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Stat Trend Menunggu Pembayaran",
+                  "text": "perlu ditindak",
+                  "x": 20,
+                  "y": 72,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 11,
+                    "fontWeight": 500,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "Stat Lunas",
+              "x": 748,
+              "y": 0,
+              "width": 310,
+              "height": 96,
+              "props": {
+                "fills": []
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "Stat BG Lunas",
+                  "x": 0,
+                  "y": 0,
+                  "width": 310,
+                  "height": 96,
+                  "props": {
+                    "fills": [
+                      "#FFFFFF"
+                    ],
+                    "cornerRadius": 14,
+                    "strokes": [
+                      "#E5E7EB"
+                    ],
+                    "strokeWeight": 1
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Stat Label Lunas",
+                  "text": "Lunas",
+                  "x": 20,
+                  "y": 18,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 500,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Stat Value Lunas",
+                  "text": "16",
+                  "x": 20,
+                  "y": 40,
+                  "props": {
+                    "fontFamily": "Poppins",
+                    "fontSize": 26,
+                    "fontWeight": 700,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Stat Trend Lunas",
+                  "text": "terverifikasi",
+                  "x": 20,
+                  "y": 72,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 11,
+                    "fontWeight": 500,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "Stat Kursi Terjual",
+              "x": 1090,
+              "y": 0,
+              "width": 310,
+              "height": 96,
+              "props": {
+                "fills": []
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "Stat BG Kursi Terjual",
+                  "x": 0,
+                  "y": 0,
+                  "width": 310,
+                  "height": 96,
+                  "props": {
+                    "fills": [
+                      "#FFFFFF"
+                    ],
+                    "cornerRadius": 14,
+                    "strokes": [
+                      "#E5E7EB"
+                    ],
+                    "strokeWeight": 1
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Stat Label Kursi Terjual",
+                  "text": "Kursi Terjual",
+                  "x": 20,
+                  "y": 18,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 500,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Stat Value Kursi Terjual",
+                  "text": "87",
+                  "x": 20,
+                  "y": 40,
+                  "props": {
+                    "fontFamily": "Poppins",
+                    "fontSize": 26,
+                    "fontWeight": 700,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Stat Trend Kursi Terjual",
+                  "text": "dari 5 jadwal",
+                  "x": 20,
+                  "y": 72,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 11,
+                    "fontWeight": 500,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "name": "Table Pemesanan",
+          "x": 64,
+          "y": 336,
+          "width": 1312,
+          "height": 368,
+          "props": {
+            "fills": []
+          },
+          "children": [
+            {
+              "type": "rectangle",
+              "name": "Table BG",
+              "x": 0,
+              "y": 0,
+              "width": 1312,
+              "height": 368,
+              "props": {
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "cornerRadius": 16,
+                "strokes": [
+                  "#E5E7EB"
+                ],
+                "strokeWeight": 1
+              }
+            },
+            {
+              "type": "frame",
+              "name": "Table Head",
+              "x": 0,
+              "y": 0,
+              "width": 1312,
+              "height": 48,
+              "props": {
+                "fills": []
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "Table Head BG",
+                  "x": 0,
+                  "y": 0,
+                  "width": 1312,
+                  "height": 48,
+                  "props": {
+                    "fills": [
+                      "#F9FAFB"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "TH No",
+                  "text": "#",
+                  "x": 88,
+                  "y": 16,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "TH Peserta",
+                  "text": "PESERTA",
+                  "x": 168,
+                  "y": 16,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "TH Trip",
+                  "text": "TRIP",
+                  "x": 452,
+                  "y": 16,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "TH Berangkat",
+                  "text": "BERANGKAT",
+                  "x": 664,
+                  "y": 16,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "TH Kursi",
+                  "text": "KURSI",
+                  "x": 828,
+                  "y": 16,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "TH Status",
+                  "text": "STATUS",
+                  "x": 916,
+                  "y": 16,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "TH Aksi",
+                  "text": "AKSI",
+                  "x": 1076,
+                  "y": 16,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "Row 24",
+              "x": 0,
+              "y": 48,
+              "width": 1312,
+              "height": 64,
+              "props": {
+                "fills": []
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "Row BG 24",
+                  "x": 0,
+                  "y": 0,
+                  "width": 1312,
+                  "height": 64,
+                  "props": {
+                    "fills": [
+                      "#FFFFFF"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Row No 24",
+                  "text": "24",
+                  "x": 88,
+                  "y": 22,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 13,
+                    "fontWeight": 500,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Row Nama 24",
+                  "text": "Cek Modal",
+                  "x": 168,
+                  "y": 14,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 14,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Row WA 24",
+                  "text": "0812-0000-1111",
+                  "x": 168,
+                  "y": 34,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Row Trip 24",
+                  "text": "Rinjani 3H2M",
+                  "x": 452,
+                  "y": 22,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 13,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Row Tgl 24",
+                  "text": "10 Jul 2026",
+                  "x": 664,
+                  "y": 22,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 13,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Row Kursi 24",
+                  "text": "2",
+                  "x": 828,
+                  "y": 22,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 13,
+                    "fontWeight": 500,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "frame",
+                  "name": "Row Status 24",
+                  "x": 916,
+                  "y": 19,
+                  "width": 96,
+                  "height": 26,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "Row Status 24 BG",
+                      "x": 0,
+                      "y": 0,
+                      "width": 96,
+                      "height": 26,
+                      "props": {
+                        "fills": [
+                          "#FEF3C7"
+                        ],
+                        "cornerRadius": 999
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "Row Status 24 Text",
+                      "text": "pending",
+                      "x": 0,
+                      "y": 4,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 11,
+                        "fontWeight": 600,
+                        "fills": [
+                          "#B45309"
+                        ],
+                        "width": 96,
+                        "textAutoResize": "height",
+                        "textAlign": "center"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "name": "Row Select 24",
+                  "x": 1076,
+                  "y": 14,
+                  "width": 132,
+                  "height": 36,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "Row Select BG 24",
+                      "x": 0,
+                      "y": 0,
+                      "width": 132,
+                      "height": 36,
+                      "props": {
+                        "fills": [
+                          "#FFFFFF"
+                        ],
+                        "cornerRadius": 8,
+                        "strokes": [
+                          "#E5E7EB"
+                        ],
+                        "strokeWeight": 1
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "Row Select Text 24",
+                      "text": "pending",
+                      "x": 12,
+                      "y": 9,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 13,
+                        "fontWeight": 500,
+                        "fills": [
+                          "#1F2937"
+                        ]
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "Row Select Caret 24",
+                      "text": "▾",
+                      "x": 108,
+                      "y": 8,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 13,
+                        "fontWeight": 500,
+                        "fills": [
+                          "#6B7280"
+                        ]
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "Row 1",
+              "x": 0,
+              "y": 112,
+              "width": 1312,
+              "height": 64,
+              "props": {
+                "fills": []
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "Row BG 1",
+                  "x": 0,
+                  "y": 0,
+                  "width": 1312,
+                  "height": 64,
+                  "props": {
+                    "fills": [
+                      "#FFFFFF"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Row No 1",
+                  "text": "1",
+                  "x": 88,
+                  "y": 22,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 13,
+                    "fontWeight": 500,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Row Nama 1",
+                  "text": "Budi Santoso",
+                  "x": 168,
+                  "y": 14,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 14,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Row WA 1",
+                  "text": "0812-3456-7890",
+                  "x": 168,
+                  "y": 34,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Row Trip 1",
+                  "text": "Rinjani 3H2M",
+                  "x": 452,
+                  "y": 22,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 13,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Row Tgl 1",
+                  "text": "10 Jul 2026",
+                  "x": 664,
+                  "y": 22,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 13,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Row Kursi 1",
+                  "text": "2",
+                  "x": 828,
+                  "y": 22,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 13,
+                    "fontWeight": 500,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "frame",
+                  "name": "Row Status 1",
+                  "x": 916,
+                  "y": 19,
+                  "width": 96,
+                  "height": 26,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "Row Status 1 BG",
+                      "x": 0,
+                      "y": 0,
+                      "width": 96,
+                      "height": 26,
+                      "props": {
+                        "fills": [
+                          "#DCFCE7"
+                        ],
+                        "cornerRadius": 999
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "Row Status 1 Text",
+                      "text": "lunas",
+                      "x": 0,
+                      "y": 4,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 11,
+                        "fontWeight": 600,
+                        "fills": [
+                          "#1B7A43"
+                        ],
+                        "width": 96,
+                        "textAutoResize": "height",
+                        "textAlign": "center"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "name": "Row Select 1",
+                  "x": 1076,
+                  "y": 14,
+                  "width": 132,
+                  "height": 36,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "Row Select BG 1",
+                      "x": 0,
+                      "y": 0,
+                      "width": 132,
+                      "height": 36,
+                      "props": {
+                        "fills": [
+                          "#FFFFFF"
+                        ],
+                        "cornerRadius": 8,
+                        "strokes": [
+                          "#E5E7EB"
+                        ],
+                        "strokeWeight": 1
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "Row Select Text 1",
+                      "text": "lunas",
+                      "x": 12,
+                      "y": 9,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 13,
+                        "fontWeight": 500,
+                        "fills": [
+                          "#1F2937"
+                        ]
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "Row Select Caret 1",
+                      "text": "▾",
+                      "x": 108,
+                      "y": 8,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 13,
+                        "fontWeight": 500,
+                        "fills": [
+                          "#6B7280"
+                        ]
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "Row 2",
+              "x": 0,
+              "y": 176,
+              "width": 1312,
+              "height": 64,
+              "props": {
+                "fills": []
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "Row BG 2",
+                  "x": 0,
+                  "y": 0,
+                  "width": 1312,
+                  "height": 64,
+                  "props": {
+                    "fills": [
+                      "#FFFFFF"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Row No 2",
+                  "text": "2",
+                  "x": 88,
+                  "y": 22,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 13,
+                    "fontWeight": 500,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Row Nama 2",
+                  "text": "Siti Aminah",
+                  "x": 168,
+                  "y": 14,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 14,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Row WA 2",
+                  "text": "0812-9876-5432",
+                  "x": 168,
+                  "y": 34,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Row Trip 2",
+                  "text": "Rinjani 3H2M",
+                  "x": 452,
+                  "y": 22,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 13,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Row Tgl 2",
+                  "text": "10 Jul 2026",
+                  "x": 664,
+                  "y": 22,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 13,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Row Kursi 2",
+                  "text": "1",
+                  "x": 828,
+                  "y": 22,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 13,
+                    "fontWeight": 500,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "frame",
+                  "name": "Row Status 2",
+                  "x": 916,
+                  "y": 19,
+                  "width": 96,
+                  "height": 26,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "Row Status 2 BG",
+                      "x": 0,
+                      "y": 0,
+                      "width": 96,
+                      "height": 26,
+                      "props": {
+                        "fills": [
+                          "#FEF3C7"
+                        ],
+                        "cornerRadius": 999
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "Row Status 2 Text",
+                      "text": "pending",
+                      "x": 0,
+                      "y": 4,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 11,
+                        "fontWeight": 600,
+                        "fills": [
+                          "#B45309"
+                        ],
+                        "width": 96,
+                        "textAutoResize": "height",
+                        "textAlign": "center"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "name": "Row Select 2",
+                  "x": 1076,
+                  "y": 14,
+                  "width": 132,
+                  "height": 36,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "Row Select BG 2",
+                      "x": 0,
+                      "y": 0,
+                      "width": 132,
+                      "height": 36,
+                      "props": {
+                        "fills": [
+                          "#FFFFFF"
+                        ],
+                        "cornerRadius": 8,
+                        "strokes": [
+                          "#E5E7EB"
+                        ],
+                        "strokeWeight": 1
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "Row Select Text 2",
+                      "text": "pending",
+                      "x": 12,
+                      "y": 9,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 13,
+                        "fontWeight": 500,
+                        "fills": [
+                          "#1F2937"
+                        ]
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "Row Select Caret 2",
+                      "text": "▾",
+                      "x": 108,
+                      "y": 8,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 13,
+                        "fontWeight": 500,
+                        "fills": [
+                          "#6B7280"
+                        ]
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "Row 3",
+              "x": 0,
+              "y": 240,
+              "width": 1312,
+              "height": 64,
+              "props": {
+                "fills": []
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "Row BG 3",
+                  "x": 0,
+                  "y": 0,
+                  "width": 1312,
+                  "height": 64,
+                  "props": {
+                    "fills": [
+                      "#FFFFFF"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Row No 3",
+                  "text": "3",
+                  "x": 88,
+                  "y": 22,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 13,
+                    "fontWeight": 500,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Row Nama 3",
+                  "text": "Andi Wijaya",
+                  "x": 168,
+                  "y": 14,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 14,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Row WA 3",
+                  "text": "0813-4567-8901",
+                  "x": 168,
+                  "y": 34,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Row Trip 3",
+                  "text": "Semeru 2H1M",
+                  "x": 452,
+                  "y": 22,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 13,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Row Tgl 3",
+                  "text": "05 Jul 2026",
+                  "x": 664,
+                  "y": 22,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 13,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Row Kursi 3",
+                  "text": "3",
+                  "x": 828,
+                  "y": 22,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 13,
+                    "fontWeight": 500,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "frame",
+                  "name": "Row Status 3",
+                  "x": 916,
+                  "y": 19,
+                  "width": 96,
+                  "height": 26,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "Row Status 3 BG",
+                      "x": 0,
+                      "y": 0,
+                      "width": 96,
+                      "height": 26,
+                      "props": {
+                        "fills": [
+                          "#FDE8E8"
+                        ],
+                        "cornerRadius": 999
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "Row Status 3 Text",
+                      "text": "batal",
+                      "x": 0,
+                      "y": 4,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 11,
+                        "fontWeight": 600,
+                        "fills": [
+                          "#DC2626"
+                        ],
+                        "width": 96,
+                        "textAutoResize": "height",
+                        "textAlign": "center"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "name": "Row Select 3",
+                  "x": 1076,
+                  "y": 14,
+                  "width": 132,
+                  "height": 36,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "Row Select BG 3",
+                      "x": 0,
+                      "y": 0,
+                      "width": 132,
+                      "height": 36,
+                      "props": {
+                        "fills": [
+                          "#FFFFFF"
+                        ],
+                        "cornerRadius": 8,
+                        "strokes": [
+                          "#E5E7EB"
+                        ],
+                        "strokeWeight": 1
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "Row Select Text 3",
+                      "text": "batal",
+                      "x": 12,
+                      "y": 9,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 13,
+                        "fontWeight": 500,
+                        "fills": [
+                          "#1F2937"
+                        ]
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "Row Select Caret 3",
+                      "text": "▾",
+                      "x": 108,
+                      "y": 8,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 13,
+                        "fontWeight": 500,
+                        "fills": [
+                          "#6B7280"
+                        ]
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "Row 4",
+              "x": 0,
+              "y": 304,
+              "width": 1312,
+              "height": 64,
+              "props": {
+                "fills": []
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "Row BG 4",
+                  "x": 0,
+                  "y": 0,
+                  "width": 1312,
+                  "height": 64,
+                  "props": {
+                    "fills": [
+                      "#FFFFFF"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Row No 4",
+                  "text": "4",
+                  "x": 88,
+                  "y": 22,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 13,
+                    "fontWeight": 500,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Row Nama 4",
+                  "text": "Dewi Lestari",
+                  "x": 168,
+                  "y": 14,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 14,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Row WA 4",
+                  "text": "0857-1111-2222",
+                  "x": 168,
+                  "y": 34,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Row Trip 4",
+                  "text": "Papandayan 1H",
+                  "x": 452,
+                  "y": 22,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 13,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Row Tgl 4",
+                  "text": "21 Jun 2026",
+                  "x": 664,
+                  "y": 22,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 13,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Row Kursi 4",
+                  "text": "2",
+                  "x": 828,
+                  "y": 22,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 13,
+                    "fontWeight": 500,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "frame",
+                  "name": "Row Status 4",
+                  "x": 916,
+                  "y": 19,
+                  "width": 96,
+                  "height": 26,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "Row Status 4 BG",
+                      "x": 0,
+                      "y": 0,
+                      "width": 96,
+                      "height": 26,
+                      "props": {
+                        "fills": [
+                          "#DCFCE7"
+                        ],
+                        "cornerRadius": 999
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "Row Status 4 Text",
+                      "text": "lunas",
+                      "x": 0,
+                      "y": 4,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 11,
+                        "fontWeight": 600,
+                        "fills": [
+                          "#1B7A43"
+                        ],
+                        "width": 96,
+                        "textAutoResize": "height",
+                        "textAlign": "center"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "name": "Row Select 4",
+                  "x": 1076,
+                  "y": 14,
+                  "width": 132,
+                  "height": 36,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "Row Select BG 4",
+                      "x": 0,
+                      "y": 0,
+                      "width": 132,
+                      "height": 36,
+                      "props": {
+                        "fills": [
+                          "#FFFFFF"
+                        ],
+                        "cornerRadius": 8,
+                        "strokes": [
+                          "#E5E7EB"
+                        ],
+                        "strokeWeight": 1
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "Row Select Text 4",
+                      "text": "lunas",
+                      "x": 12,
+                      "y": 9,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 13,
+                        "fontWeight": 500,
+                        "fills": [
+                          "#1F2937"
+                        ]
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "Row Select Caret 4",
+                      "text": "▾",
+                      "x": 108,
+                      "y": 8,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 13,
+                        "fontWeight": 500,
+                        "fills": [
+                          "#6B7280"
+                        ]
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "name": "Desktop — Admin Kuota",
+      "x": 3500,
+      "y": 0,
+      "width": 1440,
+      "height": 900,
+      "props": {
+        "fills": [
+          "#FAFAF9"
+        ]
+      },
+      "children": [
+        {
+          "type": "frame",
+          "name": "Navbar",
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 64,
+          "props": {
+            "fills": []
+          },
+          "children": [
+            {
+              "type": "rectangle",
+              "name": "Navbar BG",
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 64,
+              "props": {
+                "fills": [
+                  "#0F5132"
+                ]
+              }
+            },
+            {
+              "type": "text",
+              "name": "Navbar Brand",
+              "text": "Gunung Nusantara",
+              "x": 64,
+              "y": 21,
+              "props": {
+                "fontFamily": "Poppins",
+                "fontSize": 17,
+                "fontWeight": 600,
+                "fills": [
+                  "#FFFFFF"
+                ]
+              }
+            },
+            {
+              "type": "text",
+              "name": "Navbar Links",
+              "text": "Trip          Cara Daftar          FAQ          Kontak",
+              "x": 800,
+              "y": 25,
+              "props": {
+                "fontFamily": "Inter",
+                "fontSize": 13,
+                "fontWeight": 500,
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "opacity": 0.8
+              }
+            },
+            {
+              "type": "frame",
+              "name": "Navbar Admin",
+              "x": 1280,
+              "y": 16,
+              "width": 96,
+              "height": 32,
+              "props": {
+                "fills": []
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "Navbar Admin BG",
+                  "x": 0,
+                  "y": 0,
+                  "width": 96,
+                  "height": 32,
+                  "props": {
+                    "fills": [
+                      "#FFFFFF1A"
+                    ],
+                    "cornerRadius": 8,
+                    "strokes": [
+                      "#FFFFFF55"
+                    ],
+                    "strokeWeight": 1
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Navbar Admin Label",
+                  "text": "Admin",
+                  "x": 0,
+                  "y": 7,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 13,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#FFFFFF"
+                    ],
+                    "width": 96,
+                    "textAutoResize": "height",
+                    "textAlign": "center"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "name": "Header",
+          "x": 0,
+          "y": 64,
+          "width": 1440,
+          "height": 132,
+          "props": {
+            "fills": []
+          },
+          "children": [
+            {
+              "type": "text",
+              "name": "Header Title",
+              "text": "Panel Admin",
+              "x": 64,
+              "y": 34,
+              "props": {
+                "fontFamily": "Poppins",
+                "fontSize": 30,
+                "fontWeight": 700,
+                "fills": [
+                  "#1F2937"
+                ]
+              }
+            },
+            {
+              "type": "text",
+              "name": "Header Sub",
+              "text": "Kelola pemesanan peserta dan status pembayaran.",
+              "x": 64,
+              "y": 78,
+              "props": {
+                "fontFamily": "Inter",
+                "fontSize": 14,
+                "fontWeight": 400,
+                "fills": [
+                  "#6B7280"
+                ]
+              }
+            },
+            {
+              "type": "frame",
+              "name": "Segmented",
+              "x": 900,
+              "y": 46,
+              "width": 380,
+              "height": 40,
+              "props": {
+                "fills": []
+              },
+              "children": [
+                {
+                  "type": "frame",
+                  "name": "Tab Pemesanan",
+                  "x": 0,
+                  "y": 0,
+                  "width": 170,
+                  "height": 40,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "Tab BG Pemesanan",
+                      "x": 0,
+                      "y": 0,
+                      "width": 170,
+                      "height": 40,
+                      "props": {
+                        "fills": [
+                          "#FFFFFF"
+                        ],
+                        "cornerRadius": 9,
+                        "strokes": [
+                          "#E5E7EB"
+                        ],
+                        "strokeWeight": 1
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "Tab Label Pemesanan",
+                      "text": "Pemesanan",
+                      "x": 0,
+                      "y": 10,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 14,
+                        "fontWeight": 500,
+                        "fills": [
+                          "#6B7280"
+                        ],
+                        "width": 170,
+                        "textAutoResize": "height",
+                        "textAlign": "center"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "name": "Tab Kuota Jadwal",
+                  "x": 180,
+                  "y": 0,
+                  "width": 200,
+                  "height": 40,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "Tab BG Kuota Jadwal",
+                      "x": 0,
+                      "y": 0,
+                      "width": 200,
+                      "height": 40,
+                      "props": {
+                        "fills": [
+                          "#1B7A43"
+                        ],
+                        "cornerRadius": 9
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "Tab Label Kuota Jadwal",
+                      "text": "Kuota Jadwal",
+                      "x": 0,
+                      "y": 10,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 14,
+                        "fontWeight": 600,
+                        "fills": [
+                          "#FFFFFF"
+                        ],
+                        "width": 200,
+                        "textAutoResize": "height",
+                        "textAlign": "center"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "Logout",
+              "x": 1304,
+              "y": 46,
+              "width": 96,
+              "height": 40,
+              "props": {
+                "fills": []
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "Logout BG",
+                  "x": 0,
+                  "y": 0,
+                  "width": 96,
+                  "height": 40,
+                  "props": {
+                    "fills": [
+                      "#FFFFFF"
+                    ],
+                    "cornerRadius": 9,
+                    "strokes": [
+                      "#E5E7EB"
+                    ],
+                    "strokeWeight": 1
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Logout Label",
+                  "text": "Keluar",
+                  "x": 0,
+                  "y": 10,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 14,
+                    "fontWeight": 500,
+                    "fills": [
+                      "#6B7280"
+                    ],
+                    "width": 96,
+                    "textAutoResize": "height",
+                    "textAlign": "center"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "name": "Kuota Note",
+          "x": 64,
+          "y": 212,
+          "width": 1312,
+          "height": 76,
+          "props": {
+            "fills": []
+          },
+          "children": [
+            {
+              "type": "rectangle",
+              "name": "Kuota Note BG",
+              "x": 0,
+              "y": 0,
+              "width": 1312,
+              "height": 76,
+              "props": {
+                "fills": [
+                  "#FFFBEB"
+                ],
+                "cornerRadius": 12,
+                "strokes": [
+                  "#FDE68A"
+                ],
+                "strokeWeight": 1
+              }
+            },
+            {
+              "type": "text",
+              "name": "Kuota Note Title",
+              "text": "Kuota total tidak bisa dikurangi di bawah jumlah kursi yang sudah terisi.",
+              "x": 24,
+              "y": 16,
+              "props": {
+                "fontFamily": "Inter",
+                "fontSize": 13,
+                "fontWeight": 600,
+                "fills": [
+                  "#92400E"
+                ]
+              }
+            },
+            {
+              "type": "text",
+              "name": "Kuota Note Body",
+              "text": "Sistem menolak perubahan dan menampilkan pesan error — mencegah overbooking.",
+              "x": 24,
+              "y": 40,
+              "props": {
+                "fontFamily": "Inter",
+                "fontSize": 12,
+                "fontWeight": 400,
+                "fills": [
+                  "#B45309"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "name": "Table Kuota",
+          "x": 64,
+          "y": 336,
+          "width": 1312,
+          "height": 424,
+          "props": {
+            "fills": []
+          },
+          "children": [
+            {
+              "type": "rectangle",
+              "name": "Kuota BG",
+              "x": 0,
+              "y": 0,
+              "width": 1312,
+              "height": 424,
+              "props": {
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "cornerRadius": 16,
+                "strokes": [
+                  "#E5E7EB"
+                ],
+                "strokeWeight": 1
+              }
+            },
+            {
+              "type": "frame",
+              "name": "Kuota Head",
+              "x": 0,
+              "y": 0,
+              "width": 1312,
+              "height": 64,
+              "props": {
+                "fills": []
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "Kuota Head BG",
+                  "x": 0,
+                  "y": 0,
+                  "width": 1312,
+                  "height": 64,
+                  "props": {
+                    "fills": [
+                      "#F9FAFB"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "KTH Trip",
+                  "text": "TRIP / TANGGAL",
+                  "x": 88,
+                  "y": 24,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "KTH Terisi",
+                  "text": "KUOTA TERISI",
+                  "x": 452,
+                  "y": 24,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "KTH Status",
+                  "text": "STATUS",
+                  "x": 716,
+                  "y": 24,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "KTH Total",
+                  "text": "KUOTA TOTAL",
+                  "x": 860,
+                  "y": 24,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "KRow Rinjani 3H2M",
+              "x": 0,
+              "y": 64,
+              "width": 1312,
+              "height": 72,
+              "props": {
+                "fills": []
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "KRow BG Rinjani 3H2M",
+                  "x": 0,
+                  "y": 0,
+                  "width": 1312,
+                  "height": 72,
+                  "props": {
+                    "fills": [
+                      "#FFFFFF"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "KRow Trip Rinjani 3H2M",
+                  "text": "Rinjani 3H2M",
+                  "x": 88,
+                  "y": 16,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 14,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "KRow Tgl Rinjani 3H2M",
+                  "text": "10 Jul 2026 · Terminal Bungurasih",
+                  "x": 88,
+                  "y": 38,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "KRow Terisi Rinjani 3H2M",
+                  "text": "11/15",
+                  "x": 452,
+                  "y": 16,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 14,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "name": "KRow Bar Track Rinjani 3H2M",
+                  "x": 452,
+                  "y": 42,
+                  "width": 220,
+                  "height": 7,
+                  "props": {
+                    "fills": [
+                      "#E5E7EB"
+                    ],
+                    "cornerRadius": 4
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "name": "KRow Bar Fill Rinjani 3H2M",
+                  "x": 452,
+                  "y": 42,
+                  "width": 161,
+                  "height": 7,
+                  "props": {
+                    "fills": [
+                      "#1B7A43"
+                    ],
+                    "cornerRadius": 4
+                  }
+                },
+                {
+                  "type": "frame",
+                  "name": "KRow Status Rinjani 3H2M",
+                  "x": 716,
+                  "y": 23,
+                  "width": 96,
+                  "height": 26,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "KRow Status Rinjani 3H2M BG",
+                      "x": 0,
+                      "y": 0,
+                      "width": 96,
+                      "height": 26,
+                      "props": {
+                        "fills": [
+                          "#DCFCE7"
+                        ],
+                        "cornerRadius": 999
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "KRow Status Rinjani 3H2M Text",
+                      "text": "tersedia",
+                      "x": 0,
+                      "y": 4,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 11,
+                        "fontWeight": 600,
+                        "fills": [
+                          "#1B7A43"
+                        ],
+                        "width": 96,
+                        "textAutoResize": "height",
+                        "textAlign": "center"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "name": "KRow Input Rinjani 3H2M",
+                  "x": 860,
+                  "y": 18,
+                  "width": 120,
+                  "height": 38,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "KRow Input BG Rinjani 3H2M",
+                      "x": 0,
+                      "y": 0,
+                      "width": 120,
+                      "height": 38,
+                      "props": {
+                        "fills": [
+                          "#FFFFFF"
+                        ],
+                        "cornerRadius": 8,
+                        "strokes": [
+                          "#E5E7EB"
+                        ],
+                        "strokeWeight": 1
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "KRow Input Value Rinjani 3H2M",
+                      "text": "15",
+                      "x": 12,
+                      "y": 10,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 13,
+                        "fontWeight": 500,
+                        "fills": [
+                          "#1F2937"
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "name": "KRow Simpan Rinjani 3H2M",
+                  "x": 1000,
+                  "y": 18,
+                  "width": 120,
+                  "height": 38,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "KRow Simpan BG Rinjani 3H2M",
+                      "x": 0,
+                      "y": 0,
+                      "width": 120,
+                      "height": 38,
+                      "props": {
+                        "fills": [
+                          "#1B7A43"
+                        ],
+                        "cornerRadius": 8
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "KRow Simpan Label Rinjani 3H2M",
+                      "text": "Simpan",
+                      "x": 0,
+                      "y": 10,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 13,
+                        "fontWeight": 600,
+                        "fills": [
+                          "#FFFFFF"
+                        ],
+                        "width": 120,
+                        "textAutoResize": "height",
+                        "textAlign": "center"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "name": "KRow Sisa Rinjani 3H2M",
+                  "text": "4 kursi tersisa",
+                  "x": 1140,
+                  "y": 26,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "KRow Rinjani 3H2M",
+              "x": 0,
+              "y": 136,
+              "width": 1312,
+              "height": 72,
+              "props": {
+                "fills": []
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "KRow BG Rinjani 3H2M",
+                  "x": 0,
+                  "y": 0,
+                  "width": 1312,
+                  "height": 72,
+                  "props": {
+                    "fills": [
+                      "#FFFFFF"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "KRow Trip Rinjani 3H2M",
+                  "text": "Rinjani 3H2M",
+                  "x": 88,
+                  "y": 16,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 14,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "KRow Tgl Rinjani 3H2M",
+                  "text": "14 Agu 2026 · Terminal Bungurasih",
+                  "x": 88,
+                  "y": 38,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "KRow Terisi Rinjani 3H2M",
+                  "text": "15/15",
+                  "x": 452,
+                  "y": 16,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 14,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "name": "KRow Bar Track Rinjani 3H2M",
+                  "x": 452,
+                  "y": 42,
+                  "width": 220,
+                  "height": 7,
+                  "props": {
+                    "fills": [
+                      "#E5E7EB"
+                    ],
+                    "cornerRadius": 4
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "name": "KRow Bar Fill Rinjani 3H2M",
+                  "x": 452,
+                  "y": 42,
+                  "width": 220,
+                  "height": 7,
+                  "props": {
+                    "fills": [
+                      "#DC2626"
+                    ],
+                    "cornerRadius": 4
+                  }
+                },
+                {
+                  "type": "frame",
+                  "name": "KRow Status Rinjani 3H2M",
+                  "x": 716,
+                  "y": 23,
+                  "width": 96,
+                  "height": 26,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "KRow Status Rinjani 3H2M BG",
+                      "x": 0,
+                      "y": 0,
+                      "width": 96,
+                      "height": 26,
+                      "props": {
+                        "fills": [
+                          "#FDE8E8"
+                        ],
+                        "cornerRadius": 999
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "KRow Status Rinjani 3H2M Text",
+                      "text": "penuh",
+                      "x": 0,
+                      "y": 4,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 11,
+                        "fontWeight": 600,
+                        "fills": [
+                          "#DC2626"
+                        ],
+                        "width": 96,
+                        "textAutoResize": "height",
+                        "textAlign": "center"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "name": "KRow Input Rinjani 3H2M",
+                  "x": 860,
+                  "y": 18,
+                  "width": 120,
+                  "height": 38,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "KRow Input BG Rinjani 3H2M",
+                      "x": 0,
+                      "y": 0,
+                      "width": 120,
+                      "height": 38,
+                      "props": {
+                        "fills": [
+                          "#FFFFFF"
+                        ],
+                        "cornerRadius": 8,
+                        "strokes": [
+                          "#E5E7EB"
+                        ],
+                        "strokeWeight": 1
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "KRow Input Value Rinjani 3H2M",
+                      "text": "15",
+                      "x": 12,
+                      "y": 10,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 13,
+                        "fontWeight": 500,
+                        "fills": [
+                          "#1F2937"
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "name": "KRow Simpan Rinjani 3H2M",
+                  "x": 1000,
+                  "y": 18,
+                  "width": 120,
+                  "height": 38,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "KRow Simpan BG Rinjani 3H2M",
+                      "x": 0,
+                      "y": 0,
+                      "width": 120,
+                      "height": 38,
+                      "props": {
+                        "fills": [
+                          "#1B7A43"
+                        ],
+                        "cornerRadius": 8
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "KRow Simpan Label Rinjani 3H2M",
+                      "text": "Simpan",
+                      "x": 0,
+                      "y": 10,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 13,
+                        "fontWeight": 600,
+                        "fills": [
+                          "#FFFFFF"
+                        ],
+                        "width": 120,
+                        "textAutoResize": "height",
+                        "textAlign": "center"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "name": "KRow Sisa Rinjani 3H2M",
+                  "text": "0 kursi tersisa",
+                  "x": 1140,
+                  "y": 26,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "KRow Semeru 2H1M",
+              "x": 0,
+              "y": 208,
+              "width": 1312,
+              "height": 72,
+              "props": {
+                "fills": []
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "KRow BG Semeru 2H1M",
+                  "x": 0,
+                  "y": 0,
+                  "width": 1312,
+                  "height": 72,
+                  "props": {
+                    "fills": [
+                      "#FFFFFF"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "KRow Trip Semeru 2H1M",
+                  "text": "Semeru 2H1M",
+                  "x": 88,
+                  "y": 16,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 14,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "KRow Tgl Semeru 2H1M",
+                  "text": "05 Jul 2026 · Stasiun Malang Baru",
+                  "x": 88,
+                  "y": 38,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "KRow Terisi Semeru 2H1M",
+                  "text": "7/12",
+                  "x": 452,
+                  "y": 16,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 14,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "name": "KRow Bar Track Semeru 2H1M",
+                  "x": 452,
+                  "y": 42,
+                  "width": 220,
+                  "height": 7,
+                  "props": {
+                    "fills": [
+                      "#E5E7EB"
+                    ],
+                    "cornerRadius": 4
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "name": "KRow Bar Fill Semeru 2H1M",
+                  "x": 452,
+                  "y": 42,
+                  "width": 128,
+                  "height": 7,
+                  "props": {
+                    "fills": [
+                      "#1B7A43"
+                    ],
+                    "cornerRadius": 4
+                  }
+                },
+                {
+                  "type": "frame",
+                  "name": "KRow Status Semeru 2H1M",
+                  "x": 716,
+                  "y": 23,
+                  "width": 96,
+                  "height": 26,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "KRow Status Semeru 2H1M BG",
+                      "x": 0,
+                      "y": 0,
+                      "width": 96,
+                      "height": 26,
+                      "props": {
+                        "fills": [
+                          "#DCFCE7"
+                        ],
+                        "cornerRadius": 999
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "KRow Status Semeru 2H1M Text",
+                      "text": "tersedia",
+                      "x": 0,
+                      "y": 4,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 11,
+                        "fontWeight": 600,
+                        "fills": [
+                          "#1B7A43"
+                        ],
+                        "width": 96,
+                        "textAutoResize": "height",
+                        "textAlign": "center"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "name": "KRow Input Semeru 2H1M",
+                  "x": 860,
+                  "y": 18,
+                  "width": 120,
+                  "height": 38,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "KRow Input BG Semeru 2H1M",
+                      "x": 0,
+                      "y": 0,
+                      "width": 120,
+                      "height": 38,
+                      "props": {
+                        "fills": [
+                          "#FFFFFF"
+                        ],
+                        "cornerRadius": 8,
+                        "strokes": [
+                          "#E5E7EB"
+                        ],
+                        "strokeWeight": 1
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "KRow Input Value Semeru 2H1M",
+                      "text": "12",
+                      "x": 12,
+                      "y": 10,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 13,
+                        "fontWeight": 500,
+                        "fills": [
+                          "#1F2937"
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "name": "KRow Simpan Semeru 2H1M",
+                  "x": 1000,
+                  "y": 18,
+                  "width": 120,
+                  "height": 38,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "KRow Simpan BG Semeru 2H1M",
+                      "x": 0,
+                      "y": 0,
+                      "width": 120,
+                      "height": 38,
+                      "props": {
+                        "fills": [
+                          "#1B7A43"
+                        ],
+                        "cornerRadius": 8
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "KRow Simpan Label Semeru 2H1M",
+                      "text": "Simpan",
+                      "x": 0,
+                      "y": 10,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 13,
+                        "fontWeight": 600,
+                        "fills": [
+                          "#FFFFFF"
+                        ],
+                        "width": 120,
+                        "textAutoResize": "height",
+                        "textAlign": "center"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "name": "KRow Sisa Semeru 2H1M",
+                  "text": "5 kursi tersisa",
+                  "x": 1140,
+                  "y": 26,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "KRow Papandayan 1H",
+              "x": 0,
+              "y": 280,
+              "width": 1312,
+              "height": 72,
+              "props": {
+                "fills": []
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "KRow BG Papandayan 1H",
+                  "x": 0,
+                  "y": 0,
+                  "width": 1312,
+                  "height": 72,
+                  "props": {
+                    "fills": [
+                      "#FFFFFF"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "KRow Trip Papandayan 1H",
+                  "text": "Papandayan 1H",
+                  "x": 88,
+                  "y": 16,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 14,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "KRow Tgl Papandayan 1H",
+                  "text": "21 Jun 2026 · Alun-alun Garut",
+                  "x": 88,
+                  "y": 38,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "KRow Terisi Papandayan 1H",
+                  "text": "4/20",
+                  "x": 452,
+                  "y": 16,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 14,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "name": "KRow Bar Track Papandayan 1H",
+                  "x": 452,
+                  "y": 42,
+                  "width": 220,
+                  "height": 7,
+                  "props": {
+                    "fills": [
+                      "#E5E7EB"
+                    ],
+                    "cornerRadius": 4
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "name": "KRow Bar Fill Papandayan 1H",
+                  "x": 452,
+                  "y": 42,
+                  "width": 44,
+                  "height": 7,
+                  "props": {
+                    "fills": [
+                      "#1B7A43"
+                    ],
+                    "cornerRadius": 4
+                  }
+                },
+                {
+                  "type": "frame",
+                  "name": "KRow Status Papandayan 1H",
+                  "x": 716,
+                  "y": 23,
+                  "width": 96,
+                  "height": 26,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "KRow Status Papandayan 1H BG",
+                      "x": 0,
+                      "y": 0,
+                      "width": 96,
+                      "height": 26,
+                      "props": {
+                        "fills": [
+                          "#DCFCE7"
+                        ],
+                        "cornerRadius": 999
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "KRow Status Papandayan 1H Text",
+                      "text": "tersedia",
+                      "x": 0,
+                      "y": 4,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 11,
+                        "fontWeight": 600,
+                        "fills": [
+                          "#1B7A43"
+                        ],
+                        "width": 96,
+                        "textAutoResize": "height",
+                        "textAlign": "center"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "name": "KRow Input Papandayan 1H",
+                  "x": 860,
+                  "y": 18,
+                  "width": 120,
+                  "height": 38,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "KRow Input BG Papandayan 1H",
+                      "x": 0,
+                      "y": 0,
+                      "width": 120,
+                      "height": 38,
+                      "props": {
+                        "fills": [
+                          "#FFFFFF"
+                        ],
+                        "cornerRadius": 8,
+                        "strokes": [
+                          "#E5E7EB"
+                        ],
+                        "strokeWeight": 1
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "KRow Input Value Papandayan 1H",
+                      "text": "20",
+                      "x": 12,
+                      "y": 10,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 13,
+                        "fontWeight": 500,
+                        "fills": [
+                          "#1F2937"
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "name": "KRow Simpan Papandayan 1H",
+                  "x": 1000,
+                  "y": 18,
+                  "width": 120,
+                  "height": 38,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "KRow Simpan BG Papandayan 1H",
+                      "x": 0,
+                      "y": 0,
+                      "width": 120,
+                      "height": 38,
+                      "props": {
+                        "fills": [
+                          "#1B7A43"
+                        ],
+                        "cornerRadius": 8
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "KRow Simpan Label Papandayan 1H",
+                      "text": "Simpan",
+                      "x": 0,
+                      "y": 10,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 13,
+                        "fontWeight": 600,
+                        "fills": [
+                          "#FFFFFF"
+                        ],
+                        "width": 120,
+                        "textAutoResize": "height",
+                        "textAlign": "center"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "name": "KRow Sisa Papandayan 1H",
+                  "text": "16 kursi tersisa",
+                  "x": 1140,
+                  "y": 26,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "KRow Bromo Sunrise 2D",
+              "x": 0,
+              "y": 352,
+              "width": 1312,
+              "height": 72,
+              "props": {
+                "fills": []
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "KRow BG Bromo Sunrise 2D",
+                  "x": 0,
+                  "y": 0,
+                  "width": 1312,
+                  "height": 72,
+                  "props": {
+                    "fills": [
+                      "#FFFFFF"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "KRow Trip Bromo Sunrise 2D",
+                  "text": "Bromo Sunrise 2D",
+                  "x": 88,
+                  "y": 16,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 14,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "KRow Tgl Bromo Sunrise 2D",
+                  "text": "02 Sep 2026 · Hotel Malang",
+                  "x": 88,
+                  "y": 38,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "KRow Terisi Bromo Sunrise 2D",
+                  "text": "0/18",
+                  "x": 452,
+                  "y": 16,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 14,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#1F2937"
+                    ]
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "name": "KRow Bar Track Bromo Sunrise 2D",
+                  "x": 452,
+                  "y": 42,
+                  "width": 220,
+                  "height": 7,
+                  "props": {
+                    "fills": [
+                      "#E5E7EB"
+                    ],
+                    "cornerRadius": 4
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "name": "KRow Bar Fill Bromo Sunrise 2D",
+                  "x": 452,
+                  "y": 42,
+                  "width": 7,
+                  "height": 7,
+                  "props": {
+                    "fills": [
+                      "#1B7A43"
+                    ],
+                    "cornerRadius": 4
+                  }
+                },
+                {
+                  "type": "frame",
+                  "name": "KRow Status Bromo Sunrise 2D",
+                  "x": 716,
+                  "y": 23,
+                  "width": 96,
+                  "height": 26,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "KRow Status Bromo Sunrise 2D BG",
+                      "x": 0,
+                      "y": 0,
+                      "width": 96,
+                      "height": 26,
+                      "props": {
+                        "fills": [
+                          "#DCFCE7"
+                        ],
+                        "cornerRadius": 999
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "KRow Status Bromo Sunrise 2D Text",
+                      "text": "tersedia",
+                      "x": 0,
+                      "y": 4,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 11,
+                        "fontWeight": 600,
+                        "fills": [
+                          "#1B7A43"
+                        ],
+                        "width": 96,
+                        "textAutoResize": "height",
+                        "textAlign": "center"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "name": "KRow Input Bromo Sunrise 2D",
+                  "x": 860,
+                  "y": 18,
+                  "width": 120,
+                  "height": 38,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "KRow Input BG Bromo Sunrise 2D",
+                      "x": 0,
+                      "y": 0,
+                      "width": 120,
+                      "height": 38,
+                      "props": {
+                        "fills": [
+                          "#FFFFFF"
+                        ],
+                        "cornerRadius": 8,
+                        "strokes": [
+                          "#E5E7EB"
+                        ],
+                        "strokeWeight": 1
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "KRow Input Value Bromo Sunrise 2D",
+                      "text": "18",
+                      "x": 12,
+                      "y": 10,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 13,
+                        "fontWeight": 500,
+                        "fills": [
+                          "#1F2937"
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "name": "KRow Simpan Bromo Sunrise 2D",
+                  "x": 1000,
+                  "y": 18,
+                  "width": 120,
+                  "height": 38,
+                  "props": {
+                    "fills": []
+                  },
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "name": "KRow Simpan BG Bromo Sunrise 2D",
+                      "x": 0,
+                      "y": 0,
+                      "width": 120,
+                      "height": 38,
+                      "props": {
+                        "fills": [
+                          "#1B7A43"
+                        ],
+                        "cornerRadius": 8
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "name": "KRow Simpan Label Bromo Sunrise 2D",
+                      "text": "Simpan",
+                      "x": 0,
+                      "y": 10,
+                      "props": {
+                        "fontFamily": "Inter",
+                        "fontSize": 13,
+                        "fontWeight": 600,
+                        "fills": [
+                          "#FFFFFF"
+                        ],
+                        "width": 120,
+                        "textAutoResize": "height",
+                        "textAlign": "center"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "name": "KRow Sisa Bromo Sunrise 2D",
+                  "text": "18 kursi tersisa",
+                  "x": 1140,
+                  "y": 26,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 12,
+                    "fontWeight": 400,
+                    "fills": [
+                      "#6B7280"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "name": "Desktop — Admin Login",
+      "x": 5000,
+      "y": 0,
+      "width": 1440,
+      "height": 900,
+      "props": {
+        "fills": [
+          "#FAFAF9"
+        ]
+      },
+      "children": [
+        {
+          "type": "frame",
+          "name": "Navbar",
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 64,
+          "props": {
+            "fills": []
+          },
+          "children": [
+            {
+              "type": "rectangle",
+              "name": "Navbar BG",
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 64,
+              "props": {
+                "fills": [
+                  "#0F5132"
+                ]
+              }
+            },
+            {
+              "type": "text",
+              "name": "Navbar Brand",
+              "text": "Gunung Nusantara",
+              "x": 64,
+              "y": 21,
+              "props": {
+                "fontFamily": "Poppins",
+                "fontSize": 17,
+                "fontWeight": 600,
+                "fills": [
+                  "#FFFFFF"
+                ]
+              }
+            },
+            {
+              "type": "text",
+              "name": "Navbar Links",
+              "text": "Trip          Cara Daftar          FAQ          Kontak",
+              "x": 800,
+              "y": 25,
+              "props": {
+                "fontFamily": "Inter",
+                "fontSize": 13,
+                "fontWeight": 500,
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "opacity": 0.8
+              }
+            },
+            {
+              "type": "frame",
+              "name": "Navbar Admin",
+              "x": 1280,
+              "y": 16,
+              "width": 96,
+              "height": 32,
+              "props": {
+                "fills": []
+              },
+              "children": [
+                {
+                  "type": "rectangle",
+                  "name": "Navbar Admin BG",
+                  "x": 0,
+                  "y": 0,
+                  "width": 96,
+                  "height": 32,
+                  "props": {
+                    "fills": [
+                      "#FFFFFF1A"
+                    ],
+                    "cornerRadius": 8,
+                    "strokes": [
+                      "#FFFFFF55"
+                    ],
+                    "strokeWeight": 1
+                  }
+                },
+                {
+                  "type": "text",
+                  "name": "Navbar Admin Label",
+                  "text": "Admin",
+                  "x": 0,
+                  "y": 7,
+                  "props": {
+                    "fontFamily": "Inter",
+                    "fontSize": 13,
+                    "fontWeight": 600,
+                    "fills": [
+                      "#FFFFFF"
+                    ],
+                    "width": 96,
+                    "textAutoResize": "height",
+                    "textAlign": "center"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "name": "Login Card",
+          "x": 460,
+          "y": 220,
+          "width": 520,
+          "height": 400,
+          "props": {
+            "fills": []
+          },
+          "children": [
+            {
+              "type": "rectangle",
+              "name": "Login Card BG",
+              "x": 0,
+              "y": 0,
+              "width": 520,
+              "height": 400,
+              "props": {
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "cornerRadius": 20,
+                "strokes": [
+                  "#E5E7EB"
+                ],
+                "strokeWeight": 1
+              }
+            },
+            {
+              "type": "rectangle",
+              "name": "Login Icon BG",
+              "x": 232,
+              "y": 40,
+              "width": 56,
+              "height": 56,
+              "props": {
+                "fills": [
+                  "#DCFCE7"
+                ],
+                "cornerRadius": 28
+              }
+            },
+            {
+              "type": "text",
+              "name": "Login Icon",
+              "text": "🔒",
+              "x": 232,
+              "y": 52,
+              "props": {
+                "fontFamily": "Inter",
+                "fontSize": 22,
+                "fontWeight": 400,
+                "fills": [
+                  "#1B7A43"
+                ],
+                "width": 56,
+                "textAutoResize": "height",
+                "textAlign": "center"
+              }
+            },
+            {
+              "type": "text",
+              "name": "Login Title",
+              "text": "Masuk sebagai Admin",
+              "x": 0,
+              "y": 116,
+              "props": {
+                "fontFamily": "Poppins",
+                "fontSize": 22,
+                "fontWeight": 700,
+                "fills": [
+                  "#1F2937"
+                ],
+                "width": 520,
+                "textAutoResize": "height",
+                "textAlign": "center"
+              }
+            },
+            {
+              "type": "text",
+              "name": "Login Sub",
+              "text": "Kelola pemesanan dan kuota jadwal.",
+              "x": 0,
+              "y": 152,
+              "props": {
+                "fontFamily": "Inter",
+                "fontSize": 13,
+                "fontWeight": 400,
+                "fills": [
+                  "#6B7280"
+                ],
+                "width": 520,
+                "textAutoResize": "height",
+                "textAlign": "center"
+              }
+            },
+            {
+              "type": "text",
+              "name": "Login Label",
+              "text": "Password",
+              "x": 40,
+              "y": 196,
+              "props": {
+                "fontFamily": "Inter",
+                "fontSize": 13,
+                "fontWeight": 600,
+                "fills": [
+                  "#1F2937"
+                ]
+              }
+            },
+            {
+              "type": "rectangle",
+              "name": "Login Input",
+              "x": 40,
+              "y": 220,
+              "width": 440,
+              "height": 48,
+              "props": {
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "cornerRadius": 10,
+                "strokes": [
+                  "#E5E7EB"
+                ],
+                "strokeWeight": 1
+              }
+            },
+            {
+              "type": "text",
+              "name": "Login Placeholder",
+              "text": "••••••••",
+              "x": 56,
+              "y": 234,
+              "props": {
+                "fontFamily": "Inter",
+                "fontSize": 14,
+                "fontWeight": 400,
+                "fills": [
+                  "#6B7280"
+                ]
+              }
+            },
+            {
+              "type": "rectangle",
+              "name": "Login Button BG",
+              "x": 40,
+              "y": 292,
+              "width": 440,
+              "height": 48,
+              "props": {
+                "fills": [
+                  "#1B7A43"
+                ],
+                "cornerRadius": 10
+              }
+            },
+            {
+              "type": "text",
+              "name": "Login Button Label",
+              "text": "Masuk",
+              "x": 0,
+              "y": 306,
+              "props": {
+                "fontFamily": "Inter",
+                "fontSize": 15,
+                "fontWeight": 600,
+                "fills": [
+                  "#FFFFFF"
+                ],
+                "width": 520,
+                "textAutoResize": "height",
+                "textAlign": "center"
+              }
+            },
+            {
+              "type": "text",
+              "name": "Login Hint",
+              "text": "Password default: admin123",
+              "x": 0,
+              "y": 358,
+              "props": {
+                "fontFamily": "Inter",
+                "fontSize": 11,
+                "fontWeight": 400,
+                "fills": [
+                  "#6B7280"
+                ],
+                "width": 520,
+                "textAutoResize": "height",
+                "textAlign": "center"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

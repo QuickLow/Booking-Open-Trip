@@ -1,0 +1,6 @@
+[
+  {"command": "node.create", "params": {"type": "text", "name": "T-A", "x": 0, "y": 0, "text": "Baris satu panjang sekali untuk membungkus\nBaris dua", "props": {"fontFamily": "Inter", "fontSize": 17, "width": 300, "textAutoResize": "height", "fills": ["#000000"]}}},
+  {"command": "node.create", "params": {"type": "text", "name": "T-B", "x": 0, "y": 100, "text": "Baris satu panjang sekali untuk membungkus\nBaris dua", "props": {"fontFamily": "Inter", "fontSize": 17, "width": 300, "fills": ["#000000"]}}},
+  {"command": "node.create", "params": {"type": "text", "name": "T-C", "x": 0, "y": 200, "text": "Baris satu panjang sekali untuk membungkus\nBaris dua", "props": {"fontFamily": "Inter", "fontSize": 17, "fills": ["#000000"]}}},
+  {"command": "node.find", "params": {"name": "T-"}}
+]
