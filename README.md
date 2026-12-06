@@ -79,6 +79,17 @@ npm run deploy           # build frontend + deploy Worker
 
 Hasil: satu URL `https://gunung-nusantara.<subdomain>.workers.dev` untuk halaman, API, dan admin.
 
+### Auto-deploy dari GitHub (opsional)
+
+Setelah deploy pertama berhasil, hubungkan repo supaya tiap `git push` otomatis deploy:
+
+1. Dashboard Cloudflare → **Workers & Pages** → **Create** → **Connect to Git** → pilih repo.
+2. Build command: `npm run build`. Deploy command: `npx wrangler deploy`. Root directory: `/`.
+3. Environment variable build: `NODE_VERSION=22`.
+4. Set secret `ADMIN_PASSWORD` dan `ADMIN_TOKEN_SECRET` di **Settings → Variables and Secrets**.
+
+Syarat: `database_id` di `wrangler.jsonc` sudah terisi dan skema sudah dijalankan ke D1. Tanpa itu build/deploy gagal.
+
 Set password admin sebagai secret (jangan taruh di repo):
 
 ```
