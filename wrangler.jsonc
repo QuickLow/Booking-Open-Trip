@@ -1,0 +1,22 @@
+{
+  // Deploy: wrangler deploy. Lokal: wrangler dev (butuh npm run build dulu).
+  // Isi database_id dari output `wrangler d1 create gunung-nusantara`.
+  "name": "gunung-nusantara",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./frontend/dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "gunung-nusantara",
+      "database_id": "GANTI_DENGAN_DATABASE_ID"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}

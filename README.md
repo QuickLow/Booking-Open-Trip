@@ -4,7 +4,8 @@ Aplikasi booking web untuk open trip pendakian Gunung Nusantara (Malang, Jawa Ti
 
 ## Stack
 
-- **Backend:** Node.js, Express, SQLite (`node:sqlite`, tanpa native module)
+- **Lokal:** Node.js, Express, SQLite (`node:sqlite`, tanpa native module)
+- **Deploy:** Cloudflare Worker + D1 (SQLite), frontend jadi static assets
 - **Frontend:** React + Vite
 
 ## Struktur
@@ -14,9 +15,12 @@ Aplikasi booking web untuk open trip pendakian Gunung Nusantara (Malang, Jawa Ti
 ├── backend/
 │   ├── db/schema.sql        # Skema tabel: trip, jadwal, peserta, pemesanan
 │   ├── db/seed.sql          # Data dummy
-│   ├── scripts/init-db.js   # Init + seed database
-│   ├── data/app.db          # Database SQLite (dibuat otomatis)
-│   └── server.js            # API + panel admin
+│   ├── db/reset.sql         # Kosongkan data sebelum seed ulang
+│   ├── scripts/init-db.js   # Init + seed database lokal
+│   ├── data/app.db          # Database SQLite lokal (dibuat otomatis)
+│   └── server.js            # API Express (jalur lokal)
+├── worker/index.js          # API Worker + D1 (jalur deploy)
+├── wrangler.jsonc           # Binding ASSETS + DB
 └── frontend/                # React (halaman peserta + panel admin)
 ```
 
@@ -55,6 +59,46 @@ npm run dev
 ```
 
 Halaman: `http://localhost:5173`
+
+## Deploy ke Cloudflare (Worker + D1)
+
+Satu Worker melayani API dan frontend, satu D1 menyimpan data. Gratis, tanpa cold start, data permanen.
+
+```
+npm install
+npx wrangler login
+npx wrangler d1 create gunung-nusantara
+```
+
+Salin `database_id` dari output ke `wrangler.jsonc`, lalu:
+
+```
+npm run db:init          # skema + data demo ke D1 remote
+npm run deploy           # build frontend + deploy Worker
+```
+
+Hasil: satu URL `https://gunung-nusantara.<subdomain>.workers.dev` untuk halaman, API, dan admin.
+
+Set password admin sebagai secret (jangan taruh di repo):
+
+```
+npx wrangler secret put ADMIN_PASSWORD
+npx wrangler secret put ADMIN_TOKEN_SECRET
+```
+
+`ADMIN_TOKEN_SECRET` bebas: string acak panjang. Dipakai untuk menandatangani token admin.
+
+Tes lokal jalur Worker:
+
+```
+npm run build
+npm run db:init:local
+npm run dev              # http://localhost:8787
+```
+
+Reset data demo di D1 remote: `npm run db:reset`.
+
+Catatan: jalur lokal (`backend/` Express) tetap ada untuk pengembangan. Keduanya memakai skema SQL yang sama.
 
 ## Akun Admin
 
@@ -96,11 +140,11 @@ curl -X POST http://localhost:3000/api/pemesanan -H "Content-Type: application/j
 
 ## Anti Overbooking
 
-Pemesanan memakai transaksi `BEGIN IMMEDIATE` + conditional `UPDATE`:
+Jalur lokal memakai transaksi `BEGIN IMMEDIATE` + conditional `UPDATE`. Jalur Worker memakai satu statement bersyarat yang sama, atomik tanpa transaksi interaktif:
 
 ```sql
 UPDATE jadwal SET kuota_terisi = kuota_terisi + ?
 WHERE id = ? AND kuota_terisi + ? <= kuota_total
 ```
 
-Cek dan isi kuota atomik dalam satu transaksi — aman dari race condition. Teruji: 10 request paralel saat sisa 6 → tepat 6 sukses, 4 ditolak `409`, kuota tidak pernah lewat `kuota_total`.
+Cek dan isi kuota terjadi dalam satu operasi — aman dari race condition. Teruji: 10 request paralel saat sisa 6 → tepat 6 sukses, 4 ditolak `409`, kuota tidak pernah lewat `kuota_total`.

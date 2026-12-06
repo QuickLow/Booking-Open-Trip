@@ -1,7 +1,8 @@
 -- Skema database aplikasi booking open trip Gunung Nusantara
--- Dijalankan oleh: node scripts/init-db.js
+-- Dijalankan oleh: node scripts/init-db.js (lokal) atau wrangler d1 execute (Cloudflare)
 
-PRAGMA foreign_keys = ON;
+-- Peserta dan pemesanan memakai foreign key; server lokal menyalakan PRAGMA foreign_keys.
+-- D1 selalu menegakkan foreign key.
 
 -- Trip: paket pendakian/wisata yang ditawarkan
 CREATE TABLE IF NOT EXISTS trip (

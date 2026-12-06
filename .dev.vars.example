@@ -1,0 +1,3 @@
+# Salin ke .dev.vars untuk `wrangler dev`. Jangan commit file .dev.vars.
+ADMIN_PASSWORD=admin123
+ADMIN_TOKEN_SECRET=ganti-dengan-string-acak-panjang

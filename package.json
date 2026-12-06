@@ -1,0 +1,17 @@
+{
+  "name": "gunung-nusantara",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Booking open trip Gunung Nusantara — Worker + D1",
+  "scripts": {
+    "build": "npm --prefix frontend run build",
+    "dev": "wrangler dev",
+    "deploy": "npm run build && wrangler deploy",
+    "db:init": "wrangler d1 execute gunung-nusantara --remote --file backend/db/schema.sql && wrangler d1 execute gunung-nusantara --remote --file backend/db/seed.sql",
+    "db:reset": "wrangler d1 execute gunung-nusantara --remote --file backend/db/reset.sql && npm run db:init",
+    "db:init:local": "wrangler d1 execute gunung-nusantara --local --file backend/db/schema.sql && wrangler d1 execute gunung-nusantara --local --file backend/db/seed.sql"
+  },
+  "devDependencies": {
+    "wrangler": "^4.171.0"
+  }
+}
