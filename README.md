@@ -97,7 +97,7 @@ npx wrangler secret put ADMIN_PASSWORD
 npx wrangler secret put ADMIN_TOKEN_SECRET
 ```
 
-`ADMIN_TOKEN_SECRET` bebas: string acak panjang. Dipakai untuk menandatangani token admin.
+`ADMIN_TOKEN_SECRET` bebas: string acak panjang. Dipakai untuk menandatangani token admin. Tanpa `ADMIN_PASSWORD`, login admin di domain publik ditolak (`503`) supaya password default `admin123` tidak terbuka.
 
 Tes lokal jalur Worker:
 

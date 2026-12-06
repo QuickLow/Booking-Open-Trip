@@ -182,6 +182,11 @@ async function cekPemesanan(env, id, waParam) {
 
 async function loginAdmin(req, env) {
   const body = await req.json().catch(() => null)
+  const lokal = ['localhost', '127.0.0.1', '::1'].includes(new URL(req.url).hostname)
+  // Jangan pernah pakai password default di domain publik.
+  if (!env.ADMIN_PASSWORD && !lokal) {
+    return json({ error: 'ADMIN_PASSWORD belum diset di server' }, 503)
+  }
   if ((body || {}).password !== (env.ADMIN_PASSWORD || 'admin123')) {
     return json({ error: 'Password salah' }, 401)
   }
