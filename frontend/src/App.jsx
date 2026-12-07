@@ -164,7 +164,7 @@ export default function App() {
         <a className="nav-brand" href="#top">Gunung Nusantara</a>
         <div className="nav-links">
           <a href="#trip">Trip</a>
-          <a href="#kenapa">Cara Daftar</a>
+          <a href="#cara-daftar">Cara Daftar</a>
           <a href="#testimoni">Testimoni</a>
           <a href="#kontak">Kontak</a>
         </div>
@@ -307,6 +307,26 @@ export default function App() {
                   </span>
                 </div>
               )}
+            </section>
+
+            <section id="cara-daftar" className="section">
+              <h2>Cara Daftar</h2>
+              <p className="section-sub">Tiga langkah, kursi langsung terkunci.</p>
+              <div className="grid-3">
+                {[
+                  ['1', 'Pilih Jadwal', 'Lihat tanggal keberangkatan dan sisa kursi. Klik Pesan pada jadwal yang cocok.'],
+                  ['2', 'Isi Data', 'Lengkapi nama, WhatsApp, dan jumlah kursi. Nomor pesanan langsung terbit.'],
+                  ['3', 'Bayar & Konfirmasi', 'Transfer ke rekening admin, lalu konfirmasi lewat WhatsApp. Admin memverifikasi dan status berubah jadi lunas.'],
+                ].map(([nomor, judul, isi]) => (
+                  <div className="fitur" key={judul}>
+                    <span className="fitur-ikon">{nomor}</span>
+                    <div>
+                      <h3>{judul}</h3>
+                      <p>{isi}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
             </section>
 
             <section id="kenapa" className="section">
