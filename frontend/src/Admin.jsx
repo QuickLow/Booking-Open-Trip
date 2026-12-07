@@ -114,7 +114,6 @@ export default function Admin({ onKembali }) {
             <button className={tab === 'kuota' ? 'aktif' : ''} onClick={() => setTab('kuota')}>Kuota Jadwal</button>
           </div>
           <button className="btn btn-kosong" onClick={() => setToken('')}>Keluar</button>
-          <button className="btn btn-kosong" onClick={onKembali}>Kembali</button>
         </div>
       </header>
 
