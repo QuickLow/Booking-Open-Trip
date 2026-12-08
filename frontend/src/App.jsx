@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react'
 import './App.css'
 import Admin from './Admin.jsx'
-import Logo from './Logo.jsx'
 
 const rupiah = (n) => 'Rp ' + n.toLocaleString('id-ID')
 
@@ -162,7 +161,7 @@ export default function App() {
   return (
     <>
       <nav className="navbar">
-        <a className="nav-brand" href="#top"><Logo />Gunung Nusantara</a>
+        <a className="nav-brand" href="#top"><img className="nav-logo" src="/img/logo.png" alt="" width="40" height="40" />Gunung Nusantara</a>
         <div className="nav-links">
           <a href="#trip">Trip</a>
           <a href="#cara-daftar">Cara Daftar</a>
