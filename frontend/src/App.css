@@ -112,6 +112,9 @@ img { display: block; max-width: 100%; }
   color: #fff;
 }
 .nav-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
   font-family: var(--font-head);
   font-size: 18px;
   font-weight: 600;
